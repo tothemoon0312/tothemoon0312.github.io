@@ -293,8 +293,16 @@ const blank = () => ({
 });
 // Each account keeps its own data under luma.u.<username>. The signed-in username lives in
 // sessionStorage (this tab) or localStorage ("keep me signed in").
+// Demo mode: visitors land straight in Charlotte's demo account, no sign-in needed.
+// Signing out (profile menu) shows the sign-in / create-account screens for the rest of the visit.
+// Set to false to require sign-in again.
+const DEMO_AUTOLOGIN = true;
 function sessionUser() {
-  try { return sessionStorage.getItem('luma.session') || localStorage.getItem('luma.session') || null; } catch (e) { return null; }
+  try {
+    const u = sessionStorage.getItem('luma.session') || localStorage.getItem('luma.session');
+    if (u) return u;
+    return DEMO_AUTOLOGIN && sessionStorage.getItem('luma.signedOut') !== '1' ? 'charlotte' : null;
+  } catch (e) { return DEMO_AUTOLOGIN ? 'charlotte' : null; }
 }
 const SESSION_USER = sessionUser();
 const STORE_KEY = SESSION_USER ? 'luma.u.' + SESSION_USER : null;
