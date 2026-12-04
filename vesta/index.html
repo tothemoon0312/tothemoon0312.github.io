@@ -1684,6 +1684,7 @@ async function hashPw(pw, salt) {
 }
 function startSession(username, keep, landing) {
   try {
+    sessionStorage.removeItem('luma.signedOut');
     sessionStorage.setItem('luma.session', username);
     if (keep) localStorage.setItem('luma.session', username); else localStorage.removeItem('luma.session');
     sessionStorage.setItem('luma.landing', landing);
@@ -1692,7 +1693,7 @@ function startSession(username, keep, landing) {
   location.reload();
 }
 function signOut() {
-  try { sessionStorage.removeItem('luma.session'); localStorage.removeItem('luma.session'); } catch (e) {}
+  try { sessionStorage.removeItem('luma.session'); localStorage.removeItem('luma.session'); sessionStorage.setItem('luma.signedOut', '1'); } catch (e) {}
   history.replaceState(null, '', location.pathname);
   location.reload();
 }

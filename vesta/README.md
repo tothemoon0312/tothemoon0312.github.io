@@ -23,6 +23,10 @@ Live: https://tothemoon0312.github.io/vesta/
 | Deposits, investing, selling, balances, activity | Simulated, but consistent: one ledger drives everything (cash = deposits − buys + sells − withdrawals). Holdings are shares bought at the real price of that day, valued at the latest close |
 | Plaid-linked bank numbers | Sample data, but it adds up: $3,200 income − $2,341 spending − $373 to savings = $486 available; $4,020 of $6,000 saved = 67%, on track for month 8 of 12 |
 
+## Demo mode (no sign-in)
+
+Right now anyone who opens the link lands straight in Charlotte's demo account, with no sign-in needed. Signing out from the profile menu shows the sign-in and create-account screens for the rest of that visit. To require sign-in again, set `DEMO_AUTOLOGIN = false` in `lu-engine.js`.
+
 ## Pricing (edit in `index.html` → `CONFIG`)
 
 ```js
