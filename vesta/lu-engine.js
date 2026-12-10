@@ -293,10 +293,9 @@ const blank = () => ({
 });
 // Each account keeps its own data under luma.u.<username>. The signed-in username lives in
 // sessionStorage (this tab) or localStorage ("keep me signed in").
-// Demo mode: visitors land straight in Charlotte's demo account, no sign-in needed.
-// Signing out (profile menu) shows the sign-in / create-account screens for the rest of the visit.
-// Set to false to require sign-in again.
-const DEMO_AUTOLOGIN = true;
+// Visitors start on the welcome screen and tap "Sign in (demo)", which opens a fresh copy of the
+// Charlotte demo with an empty chat. Set to true to skip the welcome screen and open the demo directly.
+const DEMO_AUTOLOGIN = false;
 function sessionUser() {
   try {
     const u = sessionStorage.getItem('luma.session') || localStorage.getItem('luma.session');

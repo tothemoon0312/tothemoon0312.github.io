@@ -19,18 +19,20 @@ Live: https://tothemoon0312.github.io/vesta/
 | Crypto (BTC, ETH, SOL, XRP, DOGE) | Real prices and risk |
 | News + "What it means" | Real headlines; explanations are rule-based by headline type |
 | 10 free right swipes/day, Premium unlock | Real logic. Payment needs a Stripe Payment Link (below) |
+| 3% fee on each investment (a $25 buy = $0.75 to Vesta, $24.25 into the stock) | Real logic and math, shown before confirming |
 | 3% instant-withdrawal fee, free standard withdrawals | Real logic and math. No bank is connected, so no money moves |
 | Deposits, investing, selling, balances, activity | Simulated, but consistent: one ledger drives everything (cash = deposits − buys + sells − withdrawals). Holdings are shares bought at the real price of that day, valued at the latest close |
 | Plaid-linked bank numbers | Sample data, but it adds up: $3,200 income − $2,341 spending − $373 to savings = $486 available; $4,020 of $6,000 saved = 67%, on track for month 8 of 12 |
 
 ## Demo mode (no sign-in)
 
-Right now anyone who opens the link lands straight in Charlotte's demo account, with no sign-in needed. Signing out from the profile menu shows the sign-in and create-account screens for the rest of that visit. To require sign-in again, set `DEMO_AUTOLOGIN = false` in `lu-engine.js`.
+The welcome screen has a **Sign in (demo)** button. Every tap opens a fresh copy of Charlotte's demo account. Her wallet, portfolio and bank numbers stay the same, but Lu's chat starts empty, so each visitor builds their own swipe deck from what they say. **Restart demo for the next person** in the profile menu does the same. To skip the welcome screen entirely, set `DEMO_AUTOLOGIN = true` in `lu-engine.js`.
 
 ## Pricing (edit in `index.html` → `CONFIG`)
 
 ```js
 freeRightSwipesPerDay: 10,     // passes are always free
+investFeeRate: 0.03,           // 3% of each investment into a stock, fund or coin; deposits are free
 instantWithdrawFeeRate: 0.03,  // 3% commission; standard withdrawals free
 minWithdrawal: 10,             // smallest withdrawal, standard or instant
 premium: { price: 4.99, period: 'month', checkoutUrl: '' }
