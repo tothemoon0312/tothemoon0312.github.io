@@ -430,8 +430,9 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-widt
         <div id="inviteNote" class="invite" hidden></div>
       </div>
       <div class="auth-actions">
-        <button class="btn primary" data-auth="signup">Create account</button>
-        <button class="btn secondary" data-auth="signin">Sign in</button>
+        <button class="btn primary" id="demoBtn">Sign in (demo)</button>
+        <button class="btn secondary" data-auth="signup">Create account</button>
+        <button class="linkish" data-auth="signin" style="justify-self:center;margin-top:4px">I have an account</button>
         <p class="fine">Demo app · no real money moves · not financial advice</p>
       </div>
     </div>
@@ -456,7 +457,7 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-widt
       <label class="check"><input type="checkbox" id="siKeep"> Keep me signed in</label>
       <div class="err" id="siErr" role="alert"></div>
       <button class="btn primary" type="submit">Sign in</button>
-      <div class="demo-note">Demo: leave both fields blank and tap <b>Sign in</b> to explore as <b>Charlotte</b>.</div>
+      <div class="demo-note">Just looking? Leave both fields blank and tap <b>Sign in</b> to start a fresh demo.</div>
       <p class="fine">New here? <button type="button" class="linkish" data-auth="signup">Create an account</button></p>
     </form>
   </div>
@@ -523,14 +524,12 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-widt
 
     <!-- Social -->
     <section class="screen" id="s-social" hidden>
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
-        <div class="eyebrow" style="margin:0">Your circle</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin:6px 0 14px">
+        <h1 style="font-size:30px;margin:0">Circle</h1>
         <button class="link" style="margin:0" id="inviteBtn">Invite friends →</button>
       </div>
-      <h1 style="font-size:30px">Money is better together.</h1>
-      <p class="sub">Share taste, calls and streaks. Never balances.</p>
       <div class="seg three" role="tablist">
-        <button class="on" data-seg="twins">Taste twins</button>
+        <button class="on" data-seg="twins">Friends</button>
         <button data-seg="calls">Call it</button>
         <button data-seg="moments">Moments</button>
       </div>
@@ -562,6 +561,7 @@ const $ = id => document.getElementById(id);
 // Pricing lives here so it's easy to change.
 const CONFIG = {
   freeRightSwipesPerDay: 10,        // free plan: right swipes (saves) per day; passes are always free
+  investFeeRate: 0.03,              // Vesta's 3% fee on each investment into a stock, fund or coin (deposits are free)
   instantWithdrawFeeRate: 0.03,     // 3% commission on instant withdrawals; standard withdrawals are free
   minWithdrawal: 10,                // smallest amount a user can withdraw (standard or instant)
   premium: {
@@ -692,7 +692,7 @@ function renderExplore() {
     + (S.premium ? ' <span class="left-pill"><span class="premium-badge">PREMIUM</span>unlimited</span>' : ` <button class="left-pill" id="leftPill">${left} of ${CONFIG.freeRightSwipesPerDay} free saves left</button>`);
   if ($('leftPill')) $('leftPill').onclick = () => paywall(false);
   if (!deck.length) {
-    const swiped = Object.keys(S.swiped).length;
+    const swiped = S.history.length; // real swipes only (past purchases also mark stocks as liked)
     const hasSignal = Object.keys(S.weights).length || S.mentions.length || S.risk != null;
     stack.innerHTML = `<div class="empty"><div class="ring"></div>
       <h3>${swiped ? 'You\'re all caught up' : hasSignal ? 'Nothing fits those filters' : 'Let\'s find your matches'}</h3>
@@ -712,8 +712,7 @@ function renderExplore() {
     const themes = s.themes.filter(k => k !== 'dividends').slice(0, 2).map(labelOf).join(', ');
     el.innerHTML = `
       <div class="stamp pass">PASS</div><div class="stamp save">SAVE</div>
-      <div class="head"><div><div class="tk">${s.t}</div><div class="nm">${escHTML(s.name)}</div></div>
-        <span class="mpill">${matchPctL(s.sc, top)}% match</span></div>
+      <div class="head"><div><div class="tk">${s.t}</div><div class="nm">${escHTML(s.name)}</div></div></div>
       ${s.live
         ? `<div class="big">${usd(s.live.price)} ${s.live.chg1d == null ? '' : `<small style="color:${s.live.chg1d >= 0 ? 'var(--green)' : 'var(--red)'}">${s.live.chg1d >= 0 ? '+' : ''}${pct(s.live.chg1d, 2)}</small>`}</div>`
         : `<div class="big">${riskTxt} ${s.div ? '<small>pays dividend</small>' : '<small class="g">growth</small>'}</div>`}
@@ -1026,7 +1025,7 @@ function renderOverview() {
   const html = [];
   html.push(tile(IC.wallet, 'Total on Vesta', usd(T.total), null, null, `<b>${usd(T.cash)}</b> cash + <b>${usd(T.value)}</b> invested`));
   if (T.cost > 0) html.push(tile(IC.trend, 'Your investments', usd(T.value), signedPct(T.gain / T.cost), T.gain >= 0 ? '' : 'neg',
-    `${signedUsd(T.gain)} all-time on ${usd(T.cost)} put in · ${RISK_DOC ? `${asOfLabel()} close` : 'cost basis'}`));
+    `${signedUsd(T.gain)} all-time on ${usd(T.cost)} invested${S.investFees ? ` (after ${usd(S.investFees)} in Vesta fees)` : ''} · ${RISK_DOC ? `${asOfLabel()} close` : 'cost basis'}`));
   if (S.bank) {
     const b = S.bank, m = bankMath(b);
     html.push(tile(IC.dollar, 'Spending this month', usd0(b.spendThis), signedPct(m.spendChange), m.spendChange <= 0 ? '' : 'neg', `vs ${usd0(b.spendLast)} last month · ${bankLabel()}`));
@@ -1164,7 +1163,7 @@ function renderWallet() {
     const dep = a.kind === 'deposit', wd = a.kind === 'withdraw', sub_ = a.kind === 'premium', sell = a.kind === 'sell';
     const icon = dep || sell ? '<path d="M17 7 7 17M17 17H7V7"/>' : sub_ ? '<path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>' : '<path d="M7 17 17 7M7 7h10v10"/>';
     const title = dep ? 'Instant deposit' : wd ? (a.speed === 'instant' ? 'Instant withdrawal' : 'Withdrawal') : sub_ ? CONFIG.premium.name : sell ? `Sold ${a.t}` : `Bought ${a.t}`;
-    const trade = a.shares != null && a.price ? ` · ${fmtShares(a.shares)} sh @ ${usd(a.price)}` : '';
+    const trade = (a.shares != null && a.price ? ` · ${fmtShares(a.shares)} sh @ ${usd(a.price)}` : '') + (a.fee && a.kind === 'buy' ? ` · ${usd(a.fee)} fee` : '');
     const sub = dep ? `${a.note} · ${a.pending ? 'Pending clearance' : fmtDate(a.date)}`
       : wd ? (a.speed === 'instant' ? `To ${bankLabel()} · ${usd(a.fee)} fee · ${fmtDate(a.date)}` : `To ${bankLabel()} · ${a.pending ? 'Arrives in 1–3 business days' : fmtDate(a.date)}`)
       : sub_ ? `Monthly plan · charged to card · ${fmtDate(a.date)}` : `${fmtDate(a.date)}${trade}`;
@@ -1264,15 +1263,19 @@ $('withdrawBtn').onclick = () => {
     };
   });
 };
+/** Vesta's fee on an investment: 3% of the amount, taken before the rest buys shares. */
+const investFee = amt => r2(amt * CONFIG.investFeeRate);
 function invest(t, amt, date) {
   if (!(amt >= 1)) { toast('Minimum investment is $1.'); return false; }
   if (amt > S.cash + 1e-9) { toast('Not enough in your wallet. Deposit first.'); return false; }
+  const fee = investFee(amt), invested = r2(amt - fee);
   const price = date ? priceOn(t, date) : livePrice(t);
-  const shares = price ? amt / price : null;
+  const shares = price ? invested / price : null;
   const h = S.holdings[t] || { shares: 0, cost: 0 };
-  S.holdings[t] = { shares: shares != null && h.shares != null ? h.shares + shares : null, cost: r2(h.cost + amt) };
+  S.holdings[t] = { shares: shares != null && h.shares != null ? h.shares + shares : null, cost: r2(h.cost + invested) };
   S.cash = r2(S.cash - amt);
-  S.activity.unshift({ kind: 'buy', t, amt, shares, price, date: date || today() });
+  S.investFees = r2((S.investFees || 0) + fee);
+  S.activity.unshift({ kind: 'buy', t, amt, fee, invested, shares, price, date: date || today() });
   if (S.swiped[t] !== 'like') { S.swiped[t] = 'like'; S.history.push(t); }
   save(); refreshMoney(); return true;
 }
@@ -1344,7 +1347,7 @@ function stockSheet(t) {
   openSheet(`
     <div class="head" style="display:flex;justify-content:space-between;align-items:flex-start">
       <div><h2>${s.t}</h2><div class="nm">${escHTML(s.name)}</div></div>
-      ${inDeck ? `<span class="mpill">${matchPctL(inDeck.sc, top.sc)}% match</span>` : S.swiped[t] === 'like' ? '<span class="mpill">saved</span>' : ''}
+      ${S.swiped[t] === 'like' ? '<span class="mpill">saved</span>' : ''}
     </div>
     ${s.live ? `<div class="big" style="margin:14px 0 0">${usd(s.live.price)} ${s.live.chg1d == null ? '' : `<small style="color:${s.live.chg1d >= 0 ? 'var(--green)' : 'var(--red)'}">${s.live.chg1d >= 0 ? '+' : ''}${pct(s.live.chg1d, 2)}</small>`}</div>` : ''}
     <div class="bars" style="height:80px;margin-top:16px" aria-hidden="true">${bars(s)}</div>
@@ -1370,26 +1373,35 @@ function stockSheet(t) {
       <div class="k">Invest from your ${usd(S.cash)} wallet · buy any amount</div>
       <div class="amts">${[10, 25, 50].map(a => `<button data-amt="${a}" class="${a === amt ? 'on' : ''}">$${a}</button>`).join('')}<button data-amt="other">Other</button></div>
       <div class="amtrow" id="otherRow" hidden><span>$</span><input id="otherIn" inputmode="decimal" placeholder="Amount" aria-label="Custom amount"></div>
+      <div class="summary" id="invSum"></div>
       <button class="btn primary" id="investGo">Invest $${amt} in ${s.t}</button>
-      <div class="fine">Preview: orders aren't sent to a broker yet. Not financial advice.</div>
+      <div class="fine">Vesta keeps ${Math.round(CONFIG.investFeeRate * 100)}% of each investment. Adding money to your wallet is free.<br>Preview: orders aren't sent to a broker yet. Not financial advice.</div>
     </div>
     ${held ? `<div class="own"><div class="row"><span>You own</span><b>${held.shares != null ? fmtShares(held.shares) + ' shares' : s.t}</b></div>
       <div class="row"><span>Worth now</span><b>${usd(hv)}</b></div>
-      <div class="row"><span>You put in</span><b>${usd(held.cost)}</b></div>
+      <div class="row"><span>Invested (after fee)</span><b>${usd(held.cost)}</b></div>
       <div class="row"><span>Gain / loss</span><b class="${hg >= 0 ? 'up' : 'down'}">${signedUsd(hg)} (${signedPct(held.cost ? hg / held.cost : 0)})</b></div>
       <div class="amts" style="margin-top:10px">${[10, 25].filter(a => a < hv).map(a => `<button data-sell="${a}">Sell $${a}</button>`).join('')}<button data-sell="all">Sell all</button></div></div>` : ''}
     <button class="btn secondary" id="askLu" style="margin-top:14px">Ask Lu about ${s.t}</button>`, body => {
+    const pctLbl = Math.round(CONFIG.investFeeRate * 100) + '%';
+    const showSum = () => {
+      const fee = amt >= 1 ? investFee(amt) : 0, net = amt >= 1 ? r2(amt - fee) : 0, p = livePrice(t);
+      $('invSum').innerHTML = amt >= 1 ? `<div><span>Amount</span><span>${usd(amt)}</span></div><div><span>Vesta fee (${pctLbl})</span><span>−${usd(fee)}</span></div>`
+        + `<div class="total"><span>Goes into ${s.t}</span><span>${usd(net)}${p ? ` ≈ ${fmtShares(net / p)} sh` : ''}</span></div>` : '';
+    };
+    showSum();
     body.querySelectorAll('[data-amt]').forEach(b => b.onclick = () => {
       body.querySelectorAll('[data-amt]').forEach(x => x.classList.toggle('on', x === b));
       const other = b.dataset.amt === 'other';
       $('otherRow').hidden = !other;
       if (other) { $('otherIn').focus(); amt = parseAmt($('otherIn').value); } else amt = +b.dataset.amt;
       $('investGo').textContent = amt >= 1 ? `Invest ${usd(amt)} in ${s.t}` : `Invest in ${s.t}`;
+      showSum();
     });
-    $('otherIn').addEventListener('input', () => { amt = parseAmt($('otherIn').value); $('investGo').textContent = amt >= 1 ? `Invest ${usd(amt)} in ${s.t}` : `Invest in ${s.t}`; });
+    $('otherIn').addEventListener('input', () => { amt = parseAmt($('otherIn').value); $('investGo').textContent = amt >= 1 ? `Invest ${usd(amt)} in ${s.t}` : `Invest in ${s.t}`; showSum(); });
     $('investGo').onclick = () => {
       if (!invest(t, amt)) return;
-      closeSheet(); toast(`Invested ${usd(amt)} in ${t}`);
+      closeSheet(); toast(`${usd(r2(amt - investFee(amt)))} into ${t} (${usd(investFee(amt))} Vesta fee)`);
       if (current === 'explore') renderExplore(); if (current === 'portfolio') renderPortfolio();
     };
     $('askLu').onclick = () => { closeSheet(); go('ask'); setTimeout(() => send(`tell me about ${t}`), 250); };
@@ -1481,10 +1493,13 @@ function profileSheet() {
     <div class="planrow">${S.premium
       ? `<div><b>${CONFIG.premium.name} <span class="premium-badge">ACTIVE</span></b><small>Unlimited swipes · since ${fmtDate(S.premium.since)}</small></div><button class="link" style="margin:0" id="cancelPlan">Cancel</button>`
       : `<div><b>Free</b><small>${swipesLeft()} of ${CONFIG.freeRightSwipesPerDay} saves left today</small></div><button class="link" style="margin:0" id="upgrade">Upgrade →</button>`}</div>
-    <div class="planrow"><div><b>Fees paid</b><small>Instant withdrawals (${Math.round(CONFIG.instantWithdrawFeeRate * 100)}%)</small></div><span>${usd(S.feesPaid || 0)}</span></div>
-    <button class="btn primary" id="signOut" style="margin-top:22px">Sign out</button>
+    <div class="planrow"><div><b>Investing fees</b><small>${Math.round(CONFIG.investFeeRate * 100)}% of each investment</small></div><span>${usd(S.investFees || 0)}</span></div>
+    <div class="planrow"><div><b>Instant withdrawal fees</b><small>${Math.round(CONFIG.instantWithdrawFeeRate * 100)}% of instant withdrawals</small></div><span>${usd(S.feesPaid || 0)}</span></div>
+    ${P.demo ? '<button class="btn primary" id="restartDemo" style="margin-top:22px">Restart demo for the next person</button>' : ''}
+    <button class="btn ${P.demo ? 'secondary' : 'primary'}" id="signOut" style="margin-top:${P.demo ? '10px' : '22px'}">Sign out</button>
     <button class="btn secondary" id="resetDemo" style="margin-top:10px">${P.demo ? 'Reset demo account' : 'Reset my data'}</button>`, () => {
     $('signOut').onclick = signOut;
+    if ($('restartDemo')) $('restartDemo').onclick = startDemo;
     if ($('upgrade')) $('upgrade').onclick = () => paywall(false);
     if ($('cancelPlan')) $('cancelPlan').onclick = () => { if (!confirm(`Cancel ${CONFIG.premium.name}? You'll go back to ${CONFIG.freeRightSwipesPerDay} free saves a day.`)) return; S.premium = null; save(); closeSheet(); toast('Premium cancelled'); if (current === 'explore') renderExplore(); };
     $('resetDemo').onclick = () => {
@@ -1526,13 +1541,13 @@ function renderTwins() {
   const box = $('cTwins');
   const rows = FRIENDS.map(f => ({ f, m: tasteMatch(f) })).sort((x, y) => (y.m ? y.m.pct : -1) - (x.m ? x.m.pct : -1));
   const mine = new Set(Object.entries(S.swiped).filter(([, v]) => v === 'like').map(([t]) => t));
-  box.innerHTML = (rows[0].m ? '' : '<div class="tile pfy"><h3>Unlock taste twins</h3><p>Tell Lu what you\'re into and you\'ll see which friends invest like you.</p><button class="link" data-go="ask">Chat with Lu →</button></div>')
+  box.innerHTML = (rows[0].m ? '' : '<div class="tile pfy"><h3>Compare with friends</h3><p>Chat with Lu first, then see how your picks line up with your friends\'.</p><button class="link" data-go="ask">Chat with Lu →</button></div>')
     + rows.map(({ f, m }) => {
       const first = f.n.split(' ')[0], my = S.risk == null ? 3 : riskLevel(S.risk), theirs = riskLevel(f.risk);
       const both = f.saves.filter(t => mine.has(t));
       const line = m ? `${m.shared.length ? `You both like ${list(m.shared.map(k => lc(labelOf(k))))}.` : 'Different tastes, which is great for discovering new stuff.'} ${theirs > my ? `${first} plays it riskier (${theirs}/5 vs your ${my}/5).` : theirs < my ? `${first} plays it safer (${theirs}/5 vs your ${my}/5).` : `Same risk level (${my}/5).`}` : `${first} is into ${list(Object.keys(f.w).slice(0, 2).map(k => lc(labelOf(k))))}.`;
       return `<div class="twin"><div class="top"><div class="av" style="background:${f.c}">${f.i}</div><div class="who2"><b>${f.n}</b><span>@${f.id} · ${f.streak}-week streak</span></div>
-        <div class="pctm">${m ? `<b>${m.pct}%</b><span>taste match</span>` : ''}</div></div>
+        <div class="pctm">${m ? `<b>${m.pct}%</b><span>in common</span>` : ''}</div></div>
         <p>${escHTML(line)}</p>
         ${both.length ? `<div class="chips">${both.map(t => `<span class="tag">You both saved ${t}</span>`).join('')}</div>` : ''}
         <div class="btns"><button class="btn primary" data-blend="${f.id}">${S.blend === f.id ? 'Blending ✓' : 'Blend decks'}</button><button class="btn secondary" data-picks="${f.id}">${first}'s picks</button></div></div>`;
@@ -1732,27 +1747,28 @@ $('authSignup').addEventListener('submit', async e => {
 $('authSignin').addEventListener('submit', async e => {
   e.preventDefault();
   const id = $('siUser').value.trim().toLowerCase().replace(/^@/, ''), pw = $('siPass').value;
-  if (!id && !pw) { startSession('charlotte', $('siKeep').checked, 'portfolio'); return; }
-  if (id === 'charlotte' || id === 'charlotte@example.com') { startSession('charlotte', $('siKeep').checked, 'portfolio'); return; }
+  if (!id && !pw) { startDemo(); return; }
+  if (id === 'charlotte' || id === 'charlotte@example.com') { startDemo(); return; }
   const a = Object.values(accounts()).find(x => x.username === id || x.email === id);
   if (!a) { $('siErr').textContent = 'No account with that username or email on this device. Tip: leave both blank to try the demo.'; return; }
   if (await hashPw(pw, a.salt) !== a.hash) { $('siErr').textContent = 'That password doesn\'t match.'; $('siPass').classList.add('bad'); return; }
   startSession(a.username, $('siKeep').checked, 'portfolio');
 });
 
+/* "Sign in (demo)": every visitor gets a fresh copy of the demo account with an empty chat, so the swipe
+   deck is built only from what they tell Lu. Wallet, portfolio and bank numbers stay the same. */
+function startDemo() {
+  try { localStorage.removeItem('luma.u.charlotte'); } catch (e) {}
+  startSession('charlotte', false, 'ask');
+}
+$('demoBtn').onclick = startDemo;
+
 /* Charlotte's demo account: every number is produced by the same code paths a real user goes through. */
 function seedCharlotte() {
   S = blank();
   S.profile = { name: 'Charlotte', username: 'charlotte', email: 'charlotte@example.com', joined: '2026-06-03', demo: true };
   S.bank = Object.assign({}, BANK_TEMPLATE);
-  S.log = [{ who: 'ai', text: greeting('Charlotte') }];
-  for (const m of ['I\'m 24, I basically live in my Lululemon leggings, I drink way too much matcha and I\'m really into AI. I\'d be nervous if my money dropped a lot though',
-                   'no crypto or tobacco']) {
-    S.log.push({ who: 'me', text: m }); S.turns++;
-    const out = respond(m);
-    out.msgs.forEach(([t, o]) => S.log.push({ who: 'ai', text: t, cta: !!o.cta, ticker: o.ticker, term: o.term, dial: o.dial }));
-    if (out.sparks) S.sug = out.sparks;
-  }
+  S.log = [{ who: 'ai', text: greeting('Charlotte') }]; // empty chat: the visitor's own words build the deck
   ensureMoney();
   const dep = (amt, date, pending) => { S.cash = r2(S.cash + amt); S.activity.unshift({ kind: 'deposit', amt, note: bankLabel(), pending: !!pending, date }); };
   dep(500, '2026-06-03');
@@ -1763,8 +1779,7 @@ function seedCharlotte() {
   S.cash = r2(S.cash - 40); S.feesPaid = 1.2;
   S.activity.unshift({ kind: 'withdraw', amt: 40, fee: 1.2, speed: 'instant', date: '2026-10-20' });
   dep(250, '2026-11-07', true);
-  ['ELF', 'COST', 'MSFT'].forEach(t => { S.swiped[t] = 'like'; S.history.push(t); });
-  ['TSLA', 'COIN'].forEach(t => { S.swiped[t] = 'nope'; S.history.push(t); });
+  S.history = []; // past purchases aren't swipes the visitor can undo
   S.calls = [];
   save();
 }
@@ -1796,7 +1811,7 @@ function initAccount(a) {
   try { landing = sessionStorage.getItem('luma.landing'); sessionStorage.removeItem('luma.landing'); } catch (e) {}
   const h = location.hash.slice(1);
   go(SCREENS.includes(h) ? h : (landing || 'portfolio'), true);
-  if (landing) setTimeout(() => toast(landing === 'ask' ? `Welcome to Vesta, ${S.profile.name}! Say hi to Lu.` : `Welcome back, ${S.profile.name}`), 300);
+  if (landing) setTimeout(() => toast(landing !== 'ask' ? `Welcome back, ${S.profile.name}` : S.profile.demo ? 'Fresh demo. Tell Lu what you\'re into!' : `Welcome to Vesta, ${S.profile.name}! Say hi to Lu.`), 300);
 })();
 window.__luma = { understand, buildDeck, state: () => S, go, test: { decideL, maybeRiskNudge, swipesLeft, portfolioTotals, holdingValue, bankMath, tasteMatch, resolveCalls, priceOn } };
 })();
