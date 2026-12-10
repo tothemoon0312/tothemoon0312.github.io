@@ -502,6 +502,7 @@ svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-widt
         <button class="btn secondary" id="withdrawBtn">
           <svg class="i" viewBox="0 0 24 24" style="width:18px"><path d="M7 17 17 7M7 7h10v10"/></svg>Withdraw</button>
       </div>
+      <p class="fine" id="feeNote" style="text-align:left;margin:-14px 0 22px"></p>
       <div class="divider"></div>
       <div class="eyebrow" style="margin-top:24px">Activity</div>
       <div style="display:flex;justify-content:space-between;align-items:baseline">
@@ -1156,6 +1157,8 @@ function refreshMoney() {
   if (!$('s-wallet').hidden) renderWallet();
 }
 function renderWallet() {
+  const pc = r => Math.round(r * 1000) / 10 + '%';
+  $('feeNote').textContent = `Vesta fees: ${pc(CONFIG.investFeeRate)} of each investment and ${pc(CONFIG.instantWithdrawFeeRate)} on instant withdrawals. Deposits and standard withdrawals are free.`;
   $('bal').textContent = usd(S.cash);
   const pending = pendingDeposits();
   $('withdrawable').textContent = usd(withdrawable());
@@ -1792,6 +1795,8 @@ function initAccount(a) {
 
 /* ---------- Boot ---------- */
 (async function boot() {
+  // ?fresh=1 is what the pitch deck's QR code opens: skip the welcome screen and start a fresh demo.
+  try { if (new URLSearchParams(location.search).get('fresh') === '1') { startDemo(); return; } } catch (e) {}
   try {
     const inv = new URLSearchParams(location.search).get('invite');
     if (inv && /^[a-z0-9_]{3,20}$/.test(inv)) { $('inviteNote').textContent = `@${inv} invited you to Vesta 👋`; $('inviteNote').hidden = false; }
