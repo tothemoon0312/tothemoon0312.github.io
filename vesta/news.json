@@ -1,138 +1,154 @@
 {
- "generatedAt": "2027-01-01T02:05:12.377Z",
+ "generatedAt": "2027-01-02T02:11:10.414Z",
  "source": "Yahoo Finance news search; explainers are rule-based",
  "items": {
   "NVDA": [
    {
-    "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/technology/ai/articles/spacex-reportedly-nvidias-biggest-customer-000501629.html",
-    "time": 1798761901,
+    "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html",
+    "time": 1798848751,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+    "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
     "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-trade-price-225301026.html",
-    "time": 1798757581,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-cut-forward-guidance-225302373.html",
+    "time": 1798843982,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    },
    {
-    "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-223921054.html",
-    "time": 1798756761,
-    "kind": "legal",
-    "plain": "Legal or regulatory trouble costs money and attention. It usually only matters long-term if it's big compared with the company."
+    "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/warning-nvidia-investors-not-single-225016184.html",
+    "time": 1798843816,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    }
   ],
   "AMD": [
    {
-    "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/intel-stock-50-2026-amds-005602648.html",
-    "time": 1798764962,
+    "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-11-stock-10-years-230749405.html",
+    "time": 1798844869,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html",
-    "time": 1798751267,
+    "title": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ai-compute-really-race-two-170715816.html",
+    "time": 1798823235,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-intel-1-d-204402089.html",
-    "time": 1798749842,
+    "title": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-now-bigger-micron-earns-132821432.html",
+    "time": 1798810101,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "TSM": [
    {
-    "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html",
-    "time": 1798734151,
+    "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-ceo-dismissed-rival-154517339.html",
+    "time": 1798818317,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-vs-taiwan-123402474.html",
-    "time": 1798720442,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "title": "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/tsmc-taiwan-shares-beat-u-153847868.html",
+    "time": 1798817927,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    },
    {
-    "title": "China’s Yttrium Could “Grind Much of the Semiconductor Supply Chain Down to a Halt.” Lam Research and TSMC Are Exposed",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/technology/articles/china-yttrium-could-grind-much-080337331.html",
-    "time": 1798704217,
+    "title": "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-kept-adding-150525236.html",
+    "time": 1798815925,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "AVGO": [
    {
-    "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
+    "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
     "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-reportedly-agrees-lend-oracle-212025271.html",
-    "time": 1798752025,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-broadcom-micron-nvidia-very-183624763.html",
+    "time": 1798828584,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+    "publisher": "TheStreet",
+    "link": "https://finance.yahoo.com/technology/ai/articles/oracle-broadcom-line-15-7-183237547.html",
+    "time": 1798828357,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
-    "time": 1798751276,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+    "title": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
     "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/technology/ai/articles/openai-own-chips-just-got-203715016.html",
-    "time": 1798749435,
+    "link": "https://finance.yahoo.com/technology/ai/articles/ai-compute-really-race-two-170715816.html",
+    "time": 1798823235,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "ASML": [
    {
-    "title": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-just-agreed-buy-194144889.html",
-    "time": 1798746104,
-    "kind": "deal",
-    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
-   },
-   {
-    "title": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
+    "title": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
     "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/technology/articles/sk-hynix-just-ordered-another-171310658.html",
-    "time": 1798737190,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/intel-ceo-admitted-cutting-edge-153554242.html",
+    "time": 1798817754,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lam-research-3-2026-asml-140952499.html",
-    "time": 1798726192,
+    "title": "ASML gets $7 billion cushion as Congress targets China sales",
+    "publisher": "TheStreet",
+    "link": "https://finance.yahoo.com/technology/articles/asml-gets-7-billion-cushion-150700762.html",
+    "time": 1798816020,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Prediction: Here's What ASML Stock Will Be Worth in 5 Years, Now That Its 2030 Sales Forecast Is Within Reach",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-heres-asml-stock-worth-111102268.html",
+    "time": 1798801862,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    }
   ],
   "INTC": [
+   {
+    "title": "Intel Is Down 61% From Its June High. What Will It Take to Get Back to $140?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/intel-down-61-june-high-153805366.html",
+    "time": 1798817885,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/intel-ceo-admitted-cutting-edge-153554242.html",
+    "time": 1798817754,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
     "publisher": "Motley Fool",
@@ -140,148 +156,188 @@
     "time": 1798764962,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Intel (INTC) Stock Could Be Cheap Even With China Cash Flow Risk",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-could-cheap-220550086.html",
-    "time": 1798754750,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-intel-1-d-204402089.html",
-    "time": 1798749842,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "MSFT": [
    {
-    "title": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html",
-    "time": 1798753503,
+    "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-costco-micron-gone-decades-014101031.html",
+    "time": 1798854061,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
+   {
+    "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+    "publisher": "Fortune",
+    "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
+    "time": 1798843020,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-next-bailout-altman-huang-210714559.html",
-    "time": 1798751234,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization",
-    "publisher": "GlobeNewswire",
-    "link": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html",
-    "time": 1798744980,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/steve-ballmer-24-1980-told-222300333.html",
+    "time": 1798842180,
+    "kind": "deal",
+    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
    }
   ],
   "GOOGL": [
    {
-    "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/technology/ai/articles/musk-google-gemini-probably-3-002024747.html",
-    "time": 1798762824,
+    "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+    "publisher": "Fortune",
+    "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
+    "time": 1798843020,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Gemini Predicts Where Solana Could Be by the End of January",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/gemini-predicts-where-solana-could-194616044.html",
+    "time": 1798832776,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/technology/ai/articles/oracle-vs-alphabet-better-ai-192003376.html",
+    "time": 1798831203,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "META": [
    {
-    "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/technology/ai/articles/bad-timing-meta-ai-chief-212027146.html",
-    "time": 1798752027,
+    "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html",
+    "time": 1798837675,
     "kind": "earnings",
     "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/technology/ai/articles/opinion-meta-could-benefit-ai-210501612.html",
+    "time": 1798837501,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html",
+    "time": 1798834021,
+    "kind": "legal",
+    "plain": "Legal or regulatory trouble costs money and attention. It usually only matters long-term if it's big compared with the company."
    }
   ],
   "AAPL": [
    {
-    "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+    "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
     "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html",
-    "time": 1798762271,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html",
+    "time": 1798837605,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Apple’s $249 AirPods may be causing an unexpected iPhone problem",
-    "publisher": "TheStreet",
-    "link": "https://finance.yahoo.com/technology/articles/apple-249-airpods-may-causing-204700654.html",
-    "time": 1798750020,
+    "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/everyone-chasing-flashy-ai-while-174543812.html",
+    "time": 1798825543,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever.",
+    "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
     "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/technology/articles/apple-paying-memory-chips-why-192718899.html",
-    "time": 1798745238,
+    "link": "https://finance.yahoo.com/markets/options/articles/apple-stock-treading-water-aapl-172944165.html",
+    "time": 1798824584,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "AMZN": [
    {
-    "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html",
-    "time": 1798762218,
+    "title": "1 Reason to Buy Amazon Stock for the New Year",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/1-reason-buy-amazon-stock-205001563.html",
+    "time": 1798836601,
+    "kind": "deal",
+    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
+   },
+   {
+    "title": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delaware-decided-amazon-stock-abandoned-171112174.html",
+    "time": 1798823472,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60%",
+    "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
     "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-chase-coleman-fund-cut-212429899.html",
-    "time": 1798752269,
-    "kind": "deal",
-    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
+    "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-only-hyperscaler-stock-beat-141237164.html",
+    "time": 1798812757,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    }
   ],
   "ORCL": [
    {
-    "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-reportedly-agrees-lend-oracle-212025271.html",
-    "time": 1798752025,
+    "title": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/technology/ai/articles/oracle-vs-alphabet-better-ai-192003376.html",
+    "time": 1798831203,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-reported-15-7b-oracle-175508436.html",
-    "time": 1798739708,
-    "kind": "deal",
-    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
+    "title": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+    "publisher": "TheStreet",
+    "link": "https://finance.yahoo.com/technology/ai/articles/oracle-broadcom-line-15-7-183237547.html",
+    "time": 1798828357,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-reportedly-agrees-lend-oracle-151633758.html",
-    "time": 1798730193,
+    "title": "Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-may-41-130707472.html",
+    "time": 1798808827,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "CRM": [
    {
-    "title": "Salesforce (CRM) Stock Gets Fair Value Trim As Analysts Question FY28 Growth Story",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-gets-fair-171043551.html",
-    "time": 1798737043,
-    "kind": "analyst",
-    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
+    "title": "Why Is Salesforce (CRM) Down 16.6% Since Last Earnings Report?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-salesforce-crm-down-16-153003892.html",
+    "time": 1798817403,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "Salesforce Is Down 42% From Its September High. What Will It Take to Get Back to $260?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-down-42-september-high-142040090.html",
+    "time": 1798813240,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Salesforce's Sales Sped Up While Its Stock Sank",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforces-sales-sped-while-stock-125532737.html",
+    "time": 1798808132,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "ADBE": [
@@ -300,17 +356,25 @@
     "time": 1798699500,
     "kind": "analyst",
     "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
-   },
-   {
-    "title": "Does Adobe (ADBE) Trade At A Discount After Its AI Push?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/does-adobe-adbe-trade-discount-160710058.html",
-    "time": 1798560430,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "PLTR": [
+   {
+    "title": "Palantir Guided to 91% Revenue Growth, but Its Stock Is Up Just 18% in a Year. Time to Buy?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-guided-91-revenue-growth-120747574.html",
+    "time": 1798805267,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-crosses-500-billion-valuation-114724291.html",
+    "time": 1798804044,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
     "publisher": "Motley Fool",
@@ -318,46 +382,30 @@
     "time": 1798750059,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-just-hit-record-190701761.html",
-    "time": 1798744021,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/figma-vs-palantir-technologies-tech-163502382.html",
-    "time": 1798734902,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "SNOW": [
+   {
+    "title": "Snowflake (SNOW) Up 10.3% Since Last Earnings Report: Can It Continue?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-snow-10-3-since-153004623.html",
+    "time": 1798817404,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The “Safe” Giant Might Crack First",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-vs-microsoft-45-data-134534325.html",
+    "time": 1798811134,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Snowflake Inc. (SNOW) Gains As Market Dips: What You Should Know",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/snowflake-inc-snow-gains-market-214504998.html",
     "time": 1798753504,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/technology/ai/articles/strategy-expands-position-snowflake-snow-164628157.html",
-    "time": 1798735588,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/technology/ai/articles/palantir-vs-snowflake-better-ai-100502215.html",
-    "time": 1798711502,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -390,10 +438,18 @@
   ],
   "CRWD": [
    {
-    "title": "CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple—One Stock Is About to Get Re-Rated",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-vs-palantir-cyber-survival-133153532.html",
-    "time": 1798723913,
+    "title": "CrowdStrike Holdings (CRWD) Steps Into Focus As AI Cyberattacks Trigger Emergency Action",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-holdings-crwd-steps-focus-100638460.html",
+    "time": 1798797998,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Is CrowdStrike the Overlooked Way to Play the Next Phase of the AI Boom?",
+    "publisher": "MarketBeat",
+    "link": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-overlooked-way-play-next-191000568.html",
+    "time": 1798744200,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -426,31 +482,47 @@
   ],
   "TSLA": [
    {
-    "title": "Tesla’s new Gen 3 Optimus robot can play soccer. Can it work a full shift?",
-    "publisher": "Investing.com",
-    "link": "https://finance.yahoo.com/technology/ai/articles/tesla-gen-3-optimus-robot-214608550.html",
-    "time": 1798753568,
+    "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+    "publisher": "BeInCrypto",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-had-worst-since-190851585.html",
+    "time": 1798830531,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Tesla stock suffers second-worst annual decline of all time",
-    "publisher": "Yahoo Finance",
-    "link": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html",
-    "time": 1798751062,
+    "title": "Tesla faces a looming test that could redefine its future",
+    "publisher": "TheStreet",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-faces-looming-test-could-190300554.html",
+    "time": 1798830180,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-robotaxi-fleet-passes-20-202608239.html",
-    "time": 1798748768,
-    "kind": "earnings",
-    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+    "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-something-hasnt-done-3-175002449.html",
+    "time": 1798825802,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "RIVN": [
+   {
+    "title": "Rivian Lost 35% in 2026. Now Its Q4 Deliveries Have to Beat a Record by 31%",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/rivian-lost-35-2026-now-164249685.html",
+    "time": 1798821769,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "Rivian's Gift That Keeps on Giving -- Until It Doesn't",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/rivians-gift-keeps-giving-until-150502272.html",
+    "time": 1798815902,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Rivian Is Betting on Technology Tesla Has Long Dismissed. Here's Why.",
     "publisher": "Motley Fool",
@@ -458,46 +530,40 @@
     "time": 1798734902,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Rivian Just Gave Investors 12,000 Reasons to Be Optimistic",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/rivian-just-gave-investors-12-150502552.html",
-    "time": 1798729502,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Rivian Is Down 39% From Its January High. What Will It Take to Get Back to $20?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/rivian-down-39-january-high-110426718.html",
-    "time": 1798715066,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "F": [
    {
-    "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
-    "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ford-cut-recalls-2026-still-173447651.html",
-    "time": 1798738487,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Ford's Biggest Headache Could Become a Little Less Painful",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/fords-biggest-headache-could-become-170501313.html",
-    "time": 1798736701,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Slate Builds a $24,950 Truck as the Cybertruck Winds Down. That’s Bad News for Ford",
+    "title": "Tariffs Strike Again: Trump Raises Canadian Auto Tariffs to 35%. So Where Does That Leave Ford?",
     "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/slate-builds-24-950-truck-153853307.html",
-    "time": 1798731533,
+    "link": "https://finance.yahoo.com/economy/policy/articles/tariffs-strike-again-trump-raises-234631013.html",
+    "time": 1798847191,
+    "kind": "macro",
+    "plain": "This is big-picture economy news. It tends to move the whole market, not just this one company."
+   },
+   {
+    "title": "Ford sends clear message to Americans priced out of trucks",
+    "publisher": "TheStreet",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ford-sends-clear-message-americans-203700823.html",
+    "time": 1798835820,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Forget Ford: Stellantis Has More to Lose From Trump’s 35% Canadian Auto Tariff",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/economy/policy/articles/forget-ford-stellantis-more-lose-192635927.html",
+    "time": 1798831595,
+    "kind": "macro",
+    "plain": "This is big-picture economy news. It tends to move the whole market, not just this one company."
+   }
+  ],
+  "GM": [
+   {
+    "title": "General Motors (GM) Stock Looks Reasonable Following Its 162% Three Year Run",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/general-motors-gm-stock-looks-060730781.html",
+    "time": 1798783650,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -558,6 +624,14 @@
   ],
   "PLUG": [
    {
+    "title": "Plug Power, Inc. (PLUG) Is a Trending Stock: Facts to Know Before Betting on It",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/plug-power-inc-plug-trending-130004853.html",
+    "time": 1798808404,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Plug Power Is Sliding 5% Today and Has Lost 49% in 2026 as It Hovers Near $1. What Will It Take to Get PLUG Stock Back to $1.50?",
     "publisher": "24/7 Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/plug-power-sliding-5-today-185811566.html",
@@ -572,43 +646,51 @@
     "time": 1798660861,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Caught Out By Plug Power (PLUG)'s 52% Fall? Here's What Bears Saw",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/caught-plug-power-plug-52-030802903.html",
-    "time": 1798600082,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "XOM": [
    {
-    "title": "Why the Market Dipped But Exxon Mobil Holdings (XOM) Gained Today",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-exxon-mobil-214502076.html",
-    "time": 1798753502,
+    "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/dow-kicked-exxon-2020-verizon-203213926.html",
+    "time": 1798835533,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "Is ExxonMobil Holdings (XOM) A Bargain On Iraq Deals And Papua LNG Approval?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-bargain-iraq-160528008.html",
+    "time": 1798819528,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/energy/articles/exxon-stock-162-americas-oil-160510911.html",
-    "time": 1798733110,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "How Exxon and Chevron Could Rewrite Iraq’s Oil Future",
-    "publisher": "Oilprice.com",
-    "link": "https://finance.yahoo.com/energy/articles/exxon-chevron-could-rewrite-iraq-000000964.html",
-    "time": 1798675200,
+    "title": "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/energy/articles/oil-ends-2026-little-stock-142035915.html",
+    "time": 1798813235,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "CVX": [
+   {
+    "title": "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/energy/articles/iraq-oil-expansion-require-action-140906894.html",
+    "time": 1798812546,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Chevron or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/energy/articles/chevron-energy-transfer-only-one-122107053.html",
+    "time": 1798806067,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
    {
     "title": "Chevron (CVX) Gains As Market Dips: What You Should Know",
     "publisher": "Zacks",
@@ -616,46 +698,30 @@
     "time": 1798753504,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Top Analyst Reports for Chevron, Palo Alto Networks & Intel",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-chevron-palo-191500271.html",
-    "time": 1798744500,
-    "kind": "analyst",
-    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
-   },
-   {
-    "title": "Chevron's Inflation Edge Is Smaller Than It Looks",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/chevrons-inflation-edge-smaller-looks-125520595.html",
-    "time": 1798721720,
-    "kind": "macro",
-    "plain": "This is big-picture economy news. It tends to move the whole market, not just this one company."
    }
   ],
   "NKE": [
    {
-    "title": "Phil Knight Paid a College Student $35 for the Nike Swoosh in 1971 and Told Her, ‘I Don’t Love It.’ He Says the Company Later Gave Her 500 Shares She Never Sold. After Six Splits and Nike’s Worst Year This Century, They’d Be Worth About $1 Million",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/phil-knight-paid-college-student-222300369.html",
-    "time": 1798755780,
+    "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+    "publisher": "Investing.com",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-best-performing-dow-30-182410410.html",
+    "time": 1798827850,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Nike (NKE) Voluntarily Dismissed Its Air Max 95 Trademark Case",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-voluntarily-dismissed-air-220545013.html",
-    "time": 1798754745,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "title": "A $600,000 Portfolio in Nike, Atlantic Union Bankshares and Amdocs Pays $29,853 a Year in Dividends. Here’s What Happens if One Cuts",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/600-000-portfolio-nike-atlantic-173232104.html",
+    "time": 1798824752,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
    },
    {
-    "title": "Nike Stock Is Still Waiting On One Answer",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nike-stock-still-waiting-one-161004611.html",
-    "time": 1798733404,
+    "title": "Here is What to Know Beyond Why NIKE, Inc. (NKE) is a Trending Stock",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-nike-inc-130004932.html",
+    "time": 1798808404,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -688,31 +754,47 @@
   ],
   "SBUX": [
    {
+    "title": "What Starbucks (SBUX) Buyers Were Betting On",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-buyers-were-betting-011109598.html",
+    "time": 1798852269,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Starbucks or Home Depot: The One Dividend Stock I’d Hold for the Next 10 Years",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-home-depot-one-dividend-132230340.html",
+    "time": 1798809750,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
+   {
     "title": "Starbucks (SBUX) Registers a Bigger Fall Than the Market: Important Facts to Note",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-sbux-registers-bigger-fall-214504811.html",
     "time": 1798753504,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Starbucks and 2 Other Restaurant Stocks That Pay Investors While They Wait for Growth",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-2-other-restaurant-stocks-161724338.html",
-    "time": 1798733844,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Starbucks Owners Need Time: $100,000 Once Fell To $18,000",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-owners-time-100-000-110020447.html",
-    "time": 1798714820,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "MCD": [
+   {
+    "title": "Hercules Capital or McDonalds: The One Dividend Stock I’d Hold for the Next 10 Years",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hercules-capital-mcdonalds-one-dividend-172128571.html",
+    "time": 1798824088,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
+   {
+    "title": "Here is What to Know Beyond Why McDonald's Corporation (MCD) is a Trending Stock",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-mcdonalds-corporation-130005275.html",
+    "time": 1798808405,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Better Dividend Stock for Retirees: Watermark Utilities vs. McDonald’s",
     "publisher": "TIKR",
@@ -720,22 +802,6 @@
     "time": 1798751271,
     "kind": "cash",
     "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
-   },
-   {
-    "title": "McDonald's Stock Flashes Bullish Signal After 25% Recovery",
-    "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-stock-flashes-bullish-signal-155032848.html",
-    "time": 1798732232,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Mcdonalds Insider Sold Shares Worth $514,460, According to a Recent SEC Filing",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mcdonalds-insider-sold-shares-worth-134715097.html",
-    "time": 1798724835,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "CMG": [
@@ -766,75 +832,91 @@
   ],
   "KO": [
    {
+    "title": "Sugar Water Beat AI Again as Coca-Cola Is Now Worth More Than Oracle",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sugar-water-beat-ai-again-121725012.html",
+    "time": 1798805845,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "‘I Talked When I Should Have Walked,’ Warren Buffett Wrote After Holding Coca-Cola Through Its Last Run Like This. The Stock Just Had Its Best Year Since 1996, and Greg Abel’s Berkshire Holds the Same 400 Million Shares",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/talked-walked-warren-buffett-wrote-104300438.html",
+    "time": 1798800180,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Better Dividend Stock: Clorox vs. Coca-Cola",
     "publisher": "TIKR",
     "link": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-clorox-vs-190759264.html",
     "time": 1798744079,
     "kind": "cash",
     "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
-   },
-   {
-    "title": "If You Invest $200 Per Month in Coca-Cola, Here's the Dividend Income It Could Generate Over 10 Years",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/invest-200-per-month-coca-112202161.html",
-    "time": 1798716122,
-    "kind": "cash",
-    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
    }
   ],
   "PEP": [
    {
-    "title": "PepsiCo or Cummins: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-cummins-only-pick-one-150921445.html",
-    "time": 1798729761,
-    "kind": "cash",
-    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
-   },
-   {
-    "title": "Dividend safety check: PEP, KMB, and WEC for a 2027 income portfolio",
-    "publisher": "Investing.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/dividend-safety-check-pep-kmb-132421650.html",
-    "time": 1798723461,
-    "kind": "cash",
-    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
-   },
-   {
-    "title": "Here's How Many Shares of PepsiCo You'd Need for $10,000 in Yearly Dividends",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-many-shares-pepsico-youd-095001197.html",
-    "time": 1798710601,
-    "kind": "cash",
-    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
-   }
-  ],
-  "COST": [
-   {
-    "title": "Costco to Pay $15M in Class Action Labor Settlement",
-    "publisher": "Sourcing Journal",
-    "link": "https://finance.yahoo.com/small-business/articles/costco-pay-15m-class-action-130000309.html",
-    "time": 1798722000,
-    "kind": "legal",
-    "plain": "Legal or regulatory trouble costs money and attention. It usually only matters long-term if it's big compared with the company."
-   },
-   {
-    "title": "Costco Got A $489 Million Refund. Who Keeps It?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-got-489-million-refund-120523909.html",
-    "time": 1798718723,
+    "title": "PepsiCo (PEP), Why Is It Back In The Spotlight?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-pep-why-back-spotlight-011118207.html",
+    "time": 1798852278,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-may-look-220641552.html",
-    "time": 1798668401,
-    "kind": "macro",
-    "plain": "This is big-picture economy news. It tends to move the whole market, not just this one company."
+    "title": "Kraft Heinz or PepsiCo: Only One Gets My Dividend Dollars for the Next 10 Years",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/kraft-heinz-pepsico-only-one-142202906.html",
+    "time": 1798813322,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
+   {
+    "title": "Should You Worry That PepsiCo Went Quiet On This?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/worry-pepsico-went-quiet-133145365.html",
+    "time": 1798810305,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   }
+  ],
+  "COST": [
+   {
+    "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-costco-micron-gone-decades-014101031.html",
+    "time": 1798854061,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
+   {
+    "title": "Is Costco a Buy Below $1,100?",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-buy-below-1-100-234002207.html",
+    "time": 1798846802,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Costco adds a new offer that's actually bad for members",
+    "publisher": "TheStreet",
+    "link": "https://finance.yahoo.com/small-business/articles/costco-sams-club-add-risky-174700513.html",
+    "time": 1798837363,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "WMT": [
+   {
+    "title": "Micron Trades at 3.7x Forward Earnings, Walmart at 40x. “It’s Unexplainable,” Says Ross Gerber. Time to Buy Micron?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/micron-trades-3-7x-forward-110630263.html",
+    "time": 1798801590,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
    {
     "title": "What Is Walmart (WMT) Doing With AI To Predict Your Next Shopping Trip?",
     "publisher": "Simply Wall St.",
@@ -850,17 +932,17 @@
     "time": 1798722031,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Walmart has a secret advantage in the AI race, and it's sitting in your shopping cart",
-    "publisher": "Yahoo Finance",
-    "link": "https://finance.yahoo.com/markets/article/walmart-has-a-secret-advantage-in-the-ai-race-and-its-sitting-in-your-shopping-cart-125613469.html",
-    "time": 1798721773,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "TGT": [
+   {
+    "title": "The Worst Consumer Mood on Record Came With a 61% Year for Target",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/worst-consumer-mood-record-came-120224251.html",
+    "time": 1798804944,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Ken Fisher and 8 Other Big Funds Bought Target Last Quarter, While 6 Sold. Who’s Right?",
     "publisher": "TIKR",
@@ -876,17 +958,17 @@
     "time": 1798726173,
     "kind": "earnings",
     "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
-   },
-   {
-    "title": "Lowe’s vs Target: The Year-End Scoreboard Gets It Wrong. Here’s the Real Winner.",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lowe-vs-target-end-scoreboard-130825090.html",
-    "time": 1798722505,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "DIS": [
+   {
+    "title": "Disney (DIS) Stock Could Trade Near Fair Value After News",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-could-trade-042012860.html",
+    "time": 1798777212,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know",
     "publisher": "Zacks",
@@ -902,17 +984,17 @@
     "time": 1798717542,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Netflix Is Down 31% in 2026 While Disney Is Up 21%: Which Is the Better Buy?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-down-31-2026-while-145140188.html",
-    "time": 1798642300,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "NFLX": [
+   {
+    "title": "GTN or NFLX: Which Is the Better Value Stock Right Now?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/gtn-nflx-better-value-stock-154002669.html",
+    "time": 1798818002,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Own Netflix Stock? Watch Its Slowing Sales Growth",
     "publisher": "Trefis",
@@ -926,14 +1008,6 @@
     "publisher": "Trefis",
     "link": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-half-off-never-191002290.html",
     "time": 1798744202,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Michael Burry Is Worried About Growth at Netflix, But Its Fundamentals Remain Solid",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-worried-growth-netflix-140004226.html",
-    "time": 1798725604,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -980,17 +1054,25 @@
     "time": 1798442794,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Which 3 ETFs Give You Roblox As Child Safety Risks Shift?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-roblox-child-safety-210738429.html",
-    "time": 1798232858,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "TTWO": [
+   {
+    "title": "Grand Theft Auto VI Sales Won't Decide Take-Two Stock",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/grand-theft-auto-vi-sales-130028472.html",
+    "time": 1798808428,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "How Much Further Could Take-Two Stock Fall?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/much-further-could-two-stock-123243881.html",
+    "time": 1798806763,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "What You Need To Know Ahead of Take-Two Interactive’s Earnings Release",
     "publisher": "Barchart",
@@ -998,22 +1080,6 @@
     "time": 1798717978,
     "kind": "earnings",
     "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
-   },
-   {
-    "title": "Take-Two Interactive (TTWO) Dips More Than Broader Market: What You Should Know",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-ttwo-dips-more-215005616.html",
-    "time": 1798667405,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Take Two Interactive Software (TTWO) After GTA VI Launch, Is The Valuation Already Priced In?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-gta-141036459.html",
-    "time": 1798639836,
-    "kind": "product",
-    "plain": "New products are how companies grow. The real test is whether people actually buy them over the next few quarters."
    }
   ],
   "JNJ": [
@@ -1036,15 +1102,47 @@
   ],
   "LLY": [
    {
-    "title": "Is Now The Right Time For Eli Lilly Stock?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/now-time-eli-lilly-stock-155005833.html",
-    "time": 1798732205,
+    "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/healthcare/articles/moderna-going-most-valuable-drug-213534866.html",
+    "time": 1798839334,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Zepbound offering $100 discounts on GLP-1s for patients paying out-of-pocket in first 3 months of 2027",
+    "publisher": "NY Post",
+    "link": "https://finance.yahoo.com/healthcare/articles/zepbound-offering-100-discounts-glp-182336719.html",
+    "time": 1798827816,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ten-winning-years-row-turned-170102274.html",
+    "time": 1798822862,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "NVO": [
+   {
+    "title": "Novo Nordisk Could Make a Major Comeback in 2027. Here's What Needs to Go Right",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-could-major-comeback-220101403.html",
+    "time": 1798840861,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Could Glemway Make Novo Nordisk the Comeback Stock of 2027?",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/healthcare/articles/could-glemway-novo-nordisk-comeback-035001719.html",
+    "time": 1798775401,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "What Is Novo Nordisk (NVO) Signaling With Its Higher 2026 Guidance?",
     "publisher": "Simply Wall St.",
@@ -1052,25 +1150,25 @@
     "time": 1798751316,
     "kind": "earnings",
     "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
-   },
-   {
-    "title": "Here’s Why GreensKeeper Asset Management Exited Novo Nordisk A/S (NVO)",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-greenskeeper-asset-management-exited-165307439.html",
-    "time": 1798735987,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Why Novo Nordisk (NVO) Dipped More Than Broader Market Today",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-novo-nordisk-nvo-dipped-214504375.html",
-    "time": 1798667104,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "PFE": [
+   {
+    "title": "Is Pfizer Stock Still Worth Holding?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/pfizer-stock-still-worth-holding-133145422.html",
+    "time": 1798810305,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "A 70-Year-Old With $750,000 in Broadstone Net Lease, Pfizer and International Paper Collects $4,093 a Month in Dividends. How Safe Is Each Check?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/70-old-750-000-broadstone-130257708.html",
+    "time": 1798808577,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
    {
     "title": "Is Pfizer's Dividend Safe in 2027?",
     "publisher": "Motley Fool",
@@ -1078,51 +1176,43 @@
     "time": 1798723202,
     "kind": "cash",
     "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
-   },
-   {
-    "title": "Pfizer Is Up 5% in 2026 and AbbVie 27%: Which Is the Better Buy?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/pfizer-5-2026-abbvie-27-012023636.html",
-    "time": 1798680023,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "How a Roth IRA Could Save Retirees $4,110 a Year in Taxes on Pfizer and AT&T Dividends",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/roth-ira-could-save-retirees-151730617.html",
-    "time": 1798643850,
-    "kind": "cash",
-    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
    }
   ],
   "UNH": [
    {
-    "title": "UnitedHealth Group (UNH) Is Back In Focus, What Is Catching Attention?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-back-focus-070724389.html",
-    "time": 1798700844,
+    "title": "UnitedHealth Stock’s First Up Year Since 2022 Ends in a Florida Breakup",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-stock-first-since-2022-190220104.html",
+    "time": 1798830140,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "‘They Would Run Away From This Deal in a Second,’ Mark Cuban Just Wrote of UnitedHealth’s Latest Takeover Bid. Here’s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/healthcare/articles/run-away-deal-second-mark-011700932.html",
-    "time": 1798679820,
-    "kind": "deal",
-    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
+    "title": "Will UnitedHealth (UNH) Beat Estimates Again in Its Next Earnings Report?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-beat-estimates-again-161002980.html",
+    "time": 1798819802,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    },
    {
-    "title": "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know",
+    "title": "UnitedHealth Group Incorporated (UNH) Is a Trending Stock: Facts to Know Before Betting on It",
     "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-dips-more-215005135.html",
-    "time": 1798667405,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-incorporated-unh-trending-130003004.html",
+    "time": 1798808403,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "ISRG": [
+   {
+    "title": "Intuitive Surgical (ISRG) Stock Looks Reasonable After Its 33% Three Year Run",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/intuitive-surgical-isrg-stock-looks-042042387.html",
+    "time": 1798777242,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "$10,000 In Intuitive Surgical Could Lose $3,100",
     "publisher": "Trefis",
@@ -1138,43 +1228,43 @@
     "time": 1798481403,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "ISRG Faces ASC Competition: Can Its Ecosystem Protect Market Leadership?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/healthcare/articles/isrg-faces-asc-competition-ecosystem-131200522.html",
-    "time": 1798463520,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "MRNA": [
    {
-    "title": "Moderna (MRNA) Suffers a Larger Drop Than the General Market: Key Insights",
+    "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/healthcare/articles/moderna-going-most-valuable-drug-213534866.html",
+    "time": 1798839334,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+    "publisher": "Investing.com",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html",
+    "time": 1798823174,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Moderna (MRNA) Upgraded to Buy: Here's Why",
     "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-suffers-larger-drop-215004018.html",
-    "time": 1798753804,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "You Missed Moderna's Cheap Price, Not Its Proof",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/missed-modernas-cheap-price-not-161004181.html",
-    "time": 1798733404,
-    "kind": "earnings",
-    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
-   },
-   {
-    "title": "Moderna (MRNA) Could Be 13% Above Fair Value Following Patent Liability Relief",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/healthcare/articles/moderna-mrna-could-13-above-121002135.html",
-    "time": 1798719002,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-upgraded-buy-heres-160003188.html",
+    "time": 1798819203,
+    "kind": "analyst",
+    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
    }
   ],
   "JPM": [
+   {
+    "title": "Will JPMorgan's JEPQ Hold Up When Stocks Fall?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgans-jepq-hold-stocks-fall-123549027.html",
+    "time": 1798806949,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "CORRECTION – JPMorgan Asset Management (Canada) Inc.",
     "publisher": "GlobeNewswire",
@@ -1188,14 +1278,6 @@
     "publisher": "GlobeNewswire",
     "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-announces-estimated-cash-distributions-153900709.html",
     "time": 1798731540,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Visa Or JPMorgan Stock: Which Should You Buy?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-jpmorgan-stock-buy-140030191.html",
-    "time": 1798725630,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -1254,31 +1336,39 @@
   ],
   "V": [
    {
+    "title": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-stock-soared-27-more-115602389.html",
+    "time": 1798804562,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-renews-exclusive-card-020908876.html",
+    "time": 1798769348,
+    "kind": "deal",
+    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
+   },
+   {
     "title": "Visa (V) Declines More Than Market: Some Information for Investors",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-declines-more-market-214505101.html",
     "time": 1798753505,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Visa (V) Wins Even When You Don’t Pay with Visa",
-    "publisher": "TipRanks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-wins-even-don-200700968.html",
-    "time": 1798747620,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Visa (V) Unveils Stablecoin Platform to Co-Opt Emerging Cross-Border Payment Rails",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-unveils-stablecoin-platform-170126381.html",
-    "time": 1798736486,
-    "kind": "product",
-    "plain": "New products are how companies grow. The real test is whether people actually buy them over the next few quarters."
    }
   ],
   "MA": [
+   {
+    "title": "Stellar Fundamentals Drive Mastercard’s 27% Rise Over Last Six Months",
+    "publisher": "FX Empire",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/stellar-fundamentals-drive-mastercard-27-162509022.html",
+    "time": 1798820709,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "MasterCard (MA) Suffers a Larger Drop Than the General Market: Key Insights",
     "publisher": "Zacks",
@@ -1294,38 +1384,30 @@
     "time": 1798728923,
     "kind": "legal",
     "plain": "Legal or regulatory trouble costs money and attention. It usually only matters long-term if it's big compared with the company."
-   },
-   {
-    "title": "What Is Putting Mastercard (MA) Back In The Spotlight?",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/putting-mastercard-ma-back-spotlight-220708160.html",
-    "time": 1798668428,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "PYPL": [
+   {
+    "title": "PayPal (PYPL) Stock Looks Like A Bargain On Earnings",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/paypal-pypl-stock-looks-bargain-200649011.html",
+    "time": 1798834009,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "PayPal Holdings (PYPL) Could Be 18% Overvalued Following Its Latest Valuation Check",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/paypal-holdings-pypl-could-18-081028958.html",
+    "time": 1798791028,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "PayPal Holdings (PYPL): Mayar Capital Admits a 40% Loss After Its Turnaround Thesis Failed",
     "publisher": "Insider Monkey",
     "link": "https://finance.yahoo.com/markets/stocks/articles/paypal-holdings-pypl-mayar-capital-171502616.html",
     "time": 1798737302,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "PayPal vs. S&P Global: Which Stock Is a Better Buy for 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/paypal-vs-p-global-stock-112202114.html",
-    "time": 1798716122,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Nu vs. PayPal: Which Fintech Stock Has More Upside in 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nu-vs-paypal-fintech-stock-110502200.html",
-    "time": 1798715102,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -1358,31 +1440,39 @@
   ],
   "SOFI": [
    {
-    "title": "SoFi Stock Has Fallen 50% Despite Adding Millions of New Members and Jim Cramer Still Isn’t Buying It",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-stock-fallen-50-despite-220714061.html",
-    "time": 1798754834,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "BFH or SOFI: Which Is the Better Value Stock Right Now?",
+    "title": "Will SoFi Technologies (SOFI) Beat Estimates Again in Its Next Earnings Report?",
     "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bfh-sofi-better-value-stock-154004146.html",
-    "time": 1798731604,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-beat-estimates-161002758.html",
+    "time": 1798819802,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    },
    {
-    "title": "SoFi Stock Is Down More Than 50%. Here's the Price I'd Pay.",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-stock-down-more-50-145101892.html",
-    "time": 1798728661,
+    "title": "SoFi Technologies (SOFI) After The EDX Deal Still Carries An Undervalued Narrative",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-edx-deal-140932491.html",
+    "time": 1798812572,
+    "kind": "deal",
+    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
+   },
+   {
+    "title": "SoFi's Rate Risk Is Stock Swings, Not Lending Profits",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sofis-rate-risk-stock-swings-124031797.html",
+    "time": 1798807231,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "HOOD": [
+   {
+    "title": "Robinhood Is the Broker Behind Trump Accounts, Now at $13 Billion After Musk’s SpaceX Gift",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-broker-behind-trump-accounts-101344075.html",
+    "time": 1798798424,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Strategy and Robinhood Markets Are Down 40%+ From Their Highs: Which Is the Better Buy?",
     "publisher": "TIKR",
@@ -1398,90 +1488,82 @@
     "time": 1798726856,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Bernstein Adjusts Price Target on Robinhood Markets to $125 From $160",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bernstein-adjusts-price-target-robinhood-110033333.html",
-    "time": 1798714833,
-    "kind": "analyst",
-    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
    }
   ],
   "COIN": [
    {
-    "title": "A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/judge-halts-stock-perpetuals-finding-163642930.html",
-    "time": 1798735002,
+    "title": "Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/buy-coinbase-near-95-users-175758368.html",
+    "time": 1798826278,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "How Much More Could You Lose In Coinbase Stock?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/much-more-could-lose-coinbase-115516181.html",
-    "time": 1798718116,
+    "title": "COIN Stock Is at the Center of a Bigger Crypto Market Story",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/coin-stock-center-bigger-crypto-170426419.html",
+    "time": 1798823066,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Bernstein Adjusts Price Target on Coinbase Global to $200 From $250",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/bernstein-adjusts-price-target-coinbase-110036171.html",
-    "time": 1798714836,
+    "title": "Coinbase Fell By Nearly 60% in 12 Months: This Wainwright Analyst Predicts 190% Gains in The Next 12 Months",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-fell-nearly-60-12-122726076.html",
+    "time": 1798806446,
     "kind": "analyst",
     "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
    }
   ],
   "MSTR": [
    {
-    "title": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
-    "publisher": "BeInCrypto",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/microstrategys-financial-experiment-puts-mstr-012552036.html",
-    "time": 1798766752,
+    "title": "Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html",
+    "time": 1798823303,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Strategy Expands Position in Snowflake (SNOW) as High-Upside Enterprise AI Beneficiary",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/technology/ai/articles/strategy-expands-position-snowflake-snow-164628157.html",
-    "time": 1798735588,
+    "title": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/buy-bitcoin-every-floor-says-150918108.html",
+    "time": 1798816158,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Strategy Increased NVIDIA Corp. (NVDA) Exposure as GPU and Software Moat Expands",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/technology/ai/articles/strategy-increased-nvidia-corp-nvda-163052555.html",
-    "time": 1798734652,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "title": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/opinion-bitcoin-won-t-ever-142117949.html",
+    "time": 1798813277,
+    "kind": "deal",
+    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
    }
   ],
   "UBER": [
+   {
+    "title": "Uber Technologies (UBER) Sets Up $2.3 Billion Deal To Expand Business Food Delivery",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/uber-technologies-uber-sets-2-170836835.html",
+    "time": 1798823316,
+    "kind": "deal",
+    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
+   },
+   {
+    "title": "Uber Is Down 11% in a Month. What Will It Take to Get UBER Stock Back to $65?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/uber-down-11-month-uber-042818288.html",
+    "time": 1798777698,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Coupang vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
     "publisher": "Motley Fool",
     "link": "https://finance.yahoo.com/markets/stocks/articles/coupang-vs-uber-technologies-stock-212002636.html",
     "time": 1798752002,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "The Road Ahead for Uber Stock Looks More Interesting Than Ever",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/road-ahead-uber-stock-looks-180437521.html",
-    "time": 1798740277,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Uber Stock: The Driverless Story Has Changed",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/uber-stock-driverless-story-changed-160510775.html",
-    "time": 1798733110,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -1514,6 +1596,14 @@
   ],
   "BKNG": [
    {
+    "title": "Why Booking's 8% Cash Yield Comes With A Catch",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-bookings-8-cash-yield-125017695.html",
+    "time": 1798807817,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Here is What to Know Beyond Why Booking Holdings Inc. (BKNG) is a Trending Stock",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-booking-holdings-130004355.html",
@@ -1528,17 +1618,17 @@
     "time": 1798668404,
     "kind": "earnings",
     "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
-   },
-   {
-    "title": "Booking Holdings (BKNG) Registers a Bigger Fall Than the Market: Important Facts to Note",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/booking-holdings-bkng-registers-bigger-220005102.html",
-    "time": 1798668005,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "DAL": [
+   {
+    "title": "Delta Air Lines (DAL) Rises On Ukraine Peace Hopes But Is The Valuation Already Priced In",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-rises-100731088.html",
+    "time": 1798798051,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta",
     "publisher": "24/7 Wall St.",
@@ -1554,43 +1644,43 @@
     "time": 1798723597,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Delta Air Lines (DAL) Advances While Market Declines: Some Information for Investors",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/delta-air-lines-dal-advances-215003822.html",
-    "time": 1798667403,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "LMT": [
    {
-    "title": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally?",
-    "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-outperformed-rtx-l3harris-132914997.html",
-    "time": 1798723754,
+    "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-10-000-split-across-142002855.html",
+    "time": 1798813202,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
+   {
+    "title": "Lockheed Martin Stock: Should You Sell It Now?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-stock-sell-now-132519946.html",
+    "time": 1798809919,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Lockheed Martin (LMT) Stock Could Be A Bargain After Its 102% Run",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-lmt-stock-could-090741688.html",
-    "time": 1798708061,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Lockheed Martin Unit Awarded US Air Force Contract Modification",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/technology/articles/lockheed-martin-unit-awarded-us-225314316.html",
-    "time": 1798671194,
+    "title": "DFW Office Leases: Lockheed, Morgan Stanley Top 2026 List",
+    "publisher": "CRE Daily",
+    "link": "https://finance.yahoo.com/real-estate/articles/dfw-office-leases-lockheed-morgan-155448349.html",
+    "time": 1798732488,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "RKLB": [
+   {
+    "title": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here’s What’s Left of His $40,000 Gain",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/67-old-bought-1-000-170945248.html",
+    "time": 1798823385,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other",
     "publisher": "TipRanks",
@@ -1606,38 +1696,30 @@
     "time": 1798747682,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It’s Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-holds-rocket-lab-195150035.html",
-    "time": 1798746710,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "O": [
    {
-    "title": "Here's Why Realty Income Corp. (O) Fell More Than Broader Market",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-realty-income-corp-214503521.html",
-    "time": 1798753503,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Smart Retirees Hold These 4 Monthly Dividend Stocks in a Roth IRA for 100% Tax-Free Checks",
+    "title": "A $1 Million IRA in Realty Income, a Fidelity Dividend Fund and Goldman’s GPIQ, Plus Social Security, Pays About $7,570 a Month. After Federal Tax and Medicare, $6,660 Is Left",
     "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/smart-retirees-hold-4-monthly-144752452.html",
-    "time": 1798642072,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/1-million-ira-realty-income-181156587.html",
+    "time": 1798827116,
     "kind": "cash",
     "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
    },
    {
-    "title": "This Monthly Dividend Stock Could Supplement Social Security With $24,000 a Year in Passive Income",
+    "title": "Make $5,000 in Passive Income in 2027 With Just 4 Monthly Dividend Stocks",
     "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/monthly-dividend-stock-could-supplement-174749569.html",
-    "time": 1798566469,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/5-000-passive-income-2027-180100743.html",
+    "time": 1798826460,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
+   {
+    "title": "A $1,200,000 Portfolio in Realty Income, Omega Healthcare and Verizon Pays $67,919 a Year in Dividends. Here’s What Happens if One Cuts",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/1-200-000-portfolio-realty-140118997.html",
+    "time": 1798812078,
     "kind": "cash",
     "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
    }
@@ -1714,6 +1796,14 @@
   ],
   "VOO": [
    {
+    "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/better-anthropic-stock-does-longer-125840177.html",
+    "time": 1798808320,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
     "publisher": "Motley Fool",
     "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-index-fund-doesnt-225301108.html",
@@ -1728,17 +1818,17 @@
     "time": 1798725302,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Rest To VOO",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/options/articles/57-800-000-old-401-113042230.html",
-    "time": 1798716642,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "QQQ": [
+   {
+    "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/invesco-qqqs-unluckiest-buyers-waited-234002830.html",
+    "time": 1798846802,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Converting $1 Million Of QQQ? Spread It, Save $89,000",
     "publisher": "Trefis",
@@ -1754,17 +1844,17 @@
     "time": 1798729377,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
-    "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-third-235120943.html",
-    "time": 1798674680,
-    "kind": "macro",
-    "plain": "This is big-picture economy news. It tends to move the whole market, not just this one company."
    }
   ],
   "SCHD": [
+   {
+    "title": "SCHD Just Gave Its Smallest Raise Ever. For Someone Who Put In $500,000 a Year Ago, It Came to About $12 a Month",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/schd-just-gave-smallest-raise-160301014.html",
+    "time": 1798819381,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Investing $1,000 Per Month in 3 ETFs (SPY, VGT, and SCHD) Could Grow to $1 Million in 21 Years. Here's the Math.",
     "publisher": "Motley Fool",
@@ -1780,43 +1870,43 @@
     "time": 1798694641,
     "kind": "cash",
     "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
-   },
-   {
-    "title": "SCHD And Social Security: A Couple Owes $350 In Tax, The Survivor $6,729. Move Money To A Roth Now?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/schd-social-security-couple-owes-145034674.html",
-    "time": 1798642234,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "BTC": [
    {
-    "title": "Strategy's Real Risk: Even 1.5x Bitcoin Swings Since 2024",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/strategys-real-risk-even-1-163004836.html",
-    "time": 1798734604,
+    "title": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-jan-1-220509211.html",
+    "time": 1798841109,
     "kind": "crypto",
     "plain": "Crypto prices react fast to headlines about regulation, big buyers and hype. Big moves either way are normal."
    },
    {
-    "title": "The Zacks Analyst Blog Highlights IBIT, FBTC,BTC and MSBT",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/zacks-analyst-blog-highlights-ibit-063700608.html",
-    "time": 1798699020,
-    "kind": "analyst",
-    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
+    "title": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-grok-predicts-dogecoin-220208127.html",
+    "time": 1798840928,
+    "kind": "crypto",
+    "plain": "Crypto prices react fast to headlines about regulation, big buyers and hype. Big moves either way are normal."
    },
    {
-    "title": "Bitcoin ETFs to Buy on the Dip as 2027 Price Forecasts Stretch to $150,000",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-buy-dip-2027-143600088.html",
-    "time": 1798641360,
-    "kind": "deal",
-    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
+    "title": "Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-bargain-bitcoin-45-170823895.html",
+    "time": 1798823303,
+    "kind": "crypto",
+    "plain": "Crypto prices react fast to headlines about regulation, big buyers and hype. Big moves either way are normal."
    }
   ],
   "SOL": [
+   {
+    "title": "Gemini Predicts Where Solana Could Be by the End of January",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/gemini-predicts-where-solana-could-194616044.html",
+    "time": 1798832776,
+    "kind": "crypto",
+    "plain": "Crypto prices react fast to headlines about regulation, big buyers and hype. Big moves either way are normal."
+   },
    {
     "title": "XRP or Solana: Which Has Benefited More From ETF Demand Since Launch?",
     "publisher": "24/7 Wall St.",
@@ -1850,6 +1940,16 @@
     "time": 1798304019,
     "kind": "product",
     "plain": "New products are how companies grow. The real test is whether people actually buy them over the next few quarters."
+   }
+  ],
+  "DOGE": [
+   {
+    "title": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-grok-predicts-dogecoin-220208127.html",
+    "time": 1798840928,
+    "kind": "crypto",
+    "plain": "Crypto prices react fast to headlines about regulation, big buyers and hype. Big moves either way are normal."
    }
   ],
   "ELF": [
@@ -1912,14 +2012,16 @@
     "time": 1798659158,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
+   }
+  ],
+  "ONON": [
    {
-    "title": "Raised Outlook Could Be A Big Moment For Estée Lauder Stock (EL)",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/raised-outlook-could-big-moment-140558910.html",
-    "time": 1798207558,
-    "kind": "earnings",
-    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+    "title": "Is On Holding (ONON) a Buy as Wall Street Analysts Look Optimistic?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/holding-onon-buy-wall-street-133004493.html",
+    "time": 1798810204,
+    "kind": "analyst",
+    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
    }
   ],
   "DECK": [
@@ -1950,6 +2052,14 @@
   ],
   "CROX": [
    {
+    "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/laugh-shoes-want-1-000-215540221.html",
+    "time": 1798840540,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Crocs (CROX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/crocs-crox-sees-more-significant-221503478.html",
@@ -1964,14 +2074,6 @@
     "time": 1798640400,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Wolfe Research Highlights 10 Companies With Strong Buyback Potential – GM, CROX, DIS Find Place In The List",
-    "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wolfe-research-highlights-10-companies-173336390.html",
-    "time": 1798479216,
-    "kind": "cash",
-    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
    }
   ],
   "ANF": [
@@ -2046,6 +2148,14 @@
   ],
   "RL": [
    {
+    "title": "Bears are Losing Control Over Ralph Lauren (RL), Here's Why It's a 'Buy' Now",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bears-losing-control-over-ralph-135502534.html",
+    "time": 1798811702,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Ralph Lauren Trades at Premium Valuation: Should Investors Buy?",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/ralph-lauren-trades-premium-valuation-151000561.html",
@@ -2060,12 +2170,14 @@
     "time": 1798582502,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
+   }
+  ],
+  "MANU": [
    {
-    "title": "Are Consumer Discretionary Stocks Lagging  Ralph Lauren (RL) This Year?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/consumer-discretionary-stocks-lagging-ralph-134002519.html",
-    "time": 1798551602,
+    "title": "Manchester United (MANU) Stock Could Be 26% Overvalued On Transfer News",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/manchester-united-manu-stock-could-060604548.html",
+    "time": 1798783564,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -2098,26 +2210,26 @@
   ],
   "MNST": [
    {
+    "title": "Monster Beverage (MNST) Stock Looks Around Fair Value As 84% Gain Holds",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/monster-beverage-mnst-stock-looks-060702896.html",
+    "time": 1798783622,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Monster Beverage (MNST) Is Back In The Spotlight, What Is Catching Attention?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/monster-beverage-mnst-back-spotlight-050910576.html",
+    "time": 1798780150,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Kraft Heinz vs. Monster Beverage: Which Consumer Stock Is a Better Buy for 2027?",
     "publisher": "Motley Fool",
     "link": "https://finance.yahoo.com/markets/stocks/articles/kraft-heinz-vs-monster-beverage-195002460.html",
     "time": 1798487402,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Kimberly-Clark vs. Monster Beverage: Which Consumer Stock Is a Better Buy for 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/kimberly-clark-vs-monster-beverage-153051062.html",
-    "time": 1798471851,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Jim Cramer’s Monster Beverage Pick Has a Growth Story Beyond the US",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-monster-beverage-pick-191217288.html",
-    "time": 1798398737,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -2134,26 +2246,26 @@
   ],
   "STZ": [
    {
-    "title": "Seeking Clues to Constellation Brands (STZ) Q3 Earnings? A Peek Into Wall Street Projections for Key Metrics",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/seeking-clues-constellation-brands-stz-131502082.html",
-    "time": 1798722902,
-    "kind": "earnings",
-    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+    "title": "What’s Going On With Constellation Brands (STZ)?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/going-constellation-brands-stz-150755354.html",
+    "time": 1798816075,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Constellation Brands Q3 Earnings Preview: Beer Growth & Costs in Focus",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/constellation-brands-q3-earnings-preview-111200335.html",
-    "time": 1798715520,
-    "kind": "earnings",
-    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+    "title": "Constellation Brands (STZ) Stock Still Looks Below Fair Value Today",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/constellation-brands-stz-stock-still-140853171.html",
+    "time": 1798812533,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Constellation Brands or Aflac: Only One Gets My Dividend Dollars for the Next 10 Years",
+    "title": "Crescent Energy or Constellation Brands: Only One Gets My Dividend Dollars for the Next 20 Years",
     "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/constellation-brands-aflac-only-one-230722135.html",
-    "time": 1798672042,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/crescent-energy-constellation-brands-only-104053641.html",
+    "time": 1798800053,
     "kind": "cash",
     "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
    }
@@ -2256,26 +2368,26 @@
   ],
   "SNAP": [
    {
-    "title": "What to Know About a Major $500 Million Catalyst for Snap Stock",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/know-major-500-million-catalyst-193151083.html",
-    "time": 1798745511,
+    "title": "What Bears Saw Before Snap Slid",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/bears-saw-snap-slid-140907977.html",
+    "time": 1798812547,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Snap Stock's Real Test Is Its February Ad Sales",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/snap-stocks-real-test-february-164009741.html",
-    "time": 1798735209,
+    "title": "Snap (SNAP) Stock Looks Reasonable After Its 86% Five Year Fall",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/snap-snap-stock-looks-reasonable-110615437.html",
+    "time": 1798801575,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Snap Agrees To Make Changes To Protect Teen Users As Part Settlement Worth Hundreds of Millions",
-    "publisher": "International Business Times",
-    "link": "https://finance.yahoo.com/media-advertising/articles/snap-agrees-changes-protect-teen-162242303.html",
-    "time": 1798734162,
+    "title": "How Investors Are Reacting To Snap (SNAP) Teen Safety Settlement",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-snap-snap-teen-100657072.html",
+    "time": 1798798017,
     "kind": "legal",
     "plain": "Legal or regulatory trouble costs money and attention. It usually only matters long-term if it's big compared with the company."
    }
@@ -2308,28 +2420,28 @@
   ],
   "RDDT": [
    {
+    "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-vs-reddit-look-growth-184033007.html",
+    "time": 1798828833,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Reddit Inc. (RDDT) is Attracting Investor Attention: Here is What You Should Know",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-inc-rddt-attracting-investor-130005752.html",
+    "time": 1798808405,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Is Reddit (RDDT) Reasonable After 40% Revenue Growth Guidance?",
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/reddit-rddt-reasonable-40-revenue-180729848.html",
     "time": 1798740449,
     "kind": "earnings",
     "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
-   },
-   {
-    "title": "RDDT's Prospects Ride on AI Initiatives: Can It Beat GOOGL and META?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/technology/ai/articles/rddts-prospects-ride-ai-initiatives-140000194.html",
-    "time": 1798725600,
-    "kind": "earnings",
-    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
-   },
-   {
-    "title": "Baird Adjusts Price Target on Reddit to $140 From $150",
-    "publisher": "MT Newswires",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/baird-adjusts-price-target-reddit-104123864.html",
-    "time": 1798713683,
-    "kind": "analyst",
-    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
    }
   ],
   "MTCH": [
@@ -2576,6 +2688,14 @@
   ],
   "HIMS": [
    {
+    "title": "Hims & Hers Is Down 69% From Its July High. What Will It Take to Get Back to $39?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/hims-hers-down-69-july-130821971.html",
+    "time": 1798808901,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Hold Hims & Hers Near $12: 30% Sales Growth Sounds Cheap After a 69% Crash, Until You See the One Margin Trap Wrecking the Stock",
     "publisher": "24/7 Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/hold-hims-hers-near-12-173946540.html",
@@ -2590,14 +2710,6 @@
     "time": 1798721720,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Hims & Hers Health Cratered 60% in 2026: Two Wall Street Analysts Predict 160% Gains in 2027",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/hims-hers-health-cratered-60-122702316.html",
-    "time": 1798720022,
-    "kind": "analyst",
-    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
    }
   ],
   "ABT": [
@@ -2642,17 +2754,17 @@
     "time": 1798410962,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Here is What to Know Beyond Why Vertex Pharmaceuticals Incorporated (VRTX) is a Trending Stock",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-vertex-pharmaceuticals-130005950.html",
-    "time": 1798203605,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "AFRM": [
+   {
+    "title": "Affirm Fell 12% in 2026 While Revenue Grew 35%. February’s Holiday Report Is the Test",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/affirm-fell-12-2026-while-155024928.html",
+    "time": 1798818624,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
    {
     "title": "Affirm Holdings (AFRM) Faces Earnings Focus, Is It Still 31% Below Fair Value?",
     "publisher": "Simply Wall St.",
@@ -2666,14 +2778,6 @@
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/affirm-afrm-stock-looks-fully-041946202.html",
     "time": 1798690786,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "AFRM Card Gains Momentum: Can Growth Translate Into Higher Engagement?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/afrm-card-gains-momentum-growth-134600991.html",
-    "time": 1798638360,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -2698,6 +2802,14 @@
   ],
   "AXP": [
    {
+    "title": "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/amex-stock-22-off-record-164241341.html",
+    "time": 1798821761,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
     "title": "American Express (AXP) Stock Looks Undervalued On Its 83% Five Year Run",
     "publisher": "Simply Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-stock-looks-010946896.html",
@@ -2710,14 +2822,6 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/american-express-axp-sees-more-215003671.html",
     "time": 1798667403,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "$100,000 In American Express Became $474,000 In A Decade",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/100-000-american-express-became-143038575.html",
-    "time": 1798641038,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -2776,31 +2880,39 @@
   ],
   "MU": [
    {
-    "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/unless-us-buyers-replace-china-223628302.html",
-    "time": 1798756588,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-orders-another-7-185123111.html",
-    "time": 1798743083,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
+    "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
     "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/technology/articles/microns-next-growth-opportunity-may-183201200.html",
-    "time": 1798741921,
+    "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-costco-micron-gone-decades-014101031.html",
+    "time": 1798854061,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
+   {
+    "title": "Micron’s $250 Billion US Build “Will Create 90,000 Plus Jobs,” Says Its CEO. Washington Has Reason to Protect Its Margins",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/micron-250-billion-us-build-185020081.html",
+    "time": 1798829420,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-broadcom-micron-nvidia-very-183624763.html",
+    "time": 1798828584,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    }
   ],
   "QCOM": [
+   {
+    "title": "Can QUALCOMM (QCOM) Stay Cheap As Cash Flow Faces Export Risk?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stay-cheap-cash-150732325.html",
+    "time": 1798816052,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
     "publisher": "24/7 Wall St.",
@@ -2816,17 +2928,25 @@
     "time": 1798731181,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Qualcomm vs. Ingredion: Which Dividend Stock Pays You More in 10 Years?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-vs-ingredion-dividend-stock-130858737.html",
-    "time": 1798722538,
-    "kind": "cash",
-    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
    }
   ],
   "SMCI": [
+   {
+    "title": "Prediction: SMCI Stock Could Have Another Breakout Year",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-smci-stock-could-another-160428546.html",
+    "time": 1798819468,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "An Nvidia Inspector Was “Paid Off,” a Lawsuit Claims. Super Micro Has More to Lose From It",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-inspector-paid-off-lawsuit-090018917.html",
+    "time": 1798794018,
+    "kind": "legal",
+    "plain": "Legal or regulatory trouble costs money and attention. It usually only matters long-term if it's big compared with the company."
+   },
    {
     "title": "Super Micro Computer (SMCI) Unveiled New AI Storage Hardware, Where Does Fair Value Sit?",
     "publisher": "Simply Wall St.",
@@ -2834,25 +2954,17 @@
     "time": 1798740421,
     "kind": "product",
     "plain": "New products are how companies grow. The real test is whether people actually buy them over the next few quarters."
-   },
-   {
-    "title": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-lawsuit-claims-nvidia-132221962.html",
-    "time": 1798723341,
-    "kind": "legal",
-    "plain": "Legal or regulatory trouble costs money and attention. It usually only matters long-term if it's big compared with the company."
-   },
-   {
-    "title": "Can SMCI Turn Record AI Revenues Into Positive Cash Flow?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/technology/ai/articles/smci-turn-record-ai-revenues-122400615.html",
-    "time": 1798719840,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "SOUN": [
+   {
+    "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/technology/ai/articles/openai-anthropic-meta-just-went-103401250.html",
+    "time": 1798799641,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "SoundHound AI Stock Forecast 2027: What Analysts and Technicals Say",
     "publisher": "TipRanks",
@@ -2868,17 +2980,25 @@
     "time": 1798638180,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "SoundHound AI Is Down 78% From Its January High. What Will It Take to Get Back to $12?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/soundhound-ai-down-78-january-053724595.html",
-    "time": 1798609044,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "IONQ": [
+   {
+    "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-1-000-investment-ionq-213501571.html",
+    "time": 1798839301,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/forget-ionq-buy-other-quantum-052003253.html",
+    "time": 1798780803,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Here's Why IonQ, Inc. (IONQ) Fell More Than Broader Market",
     "publisher": "Zacks",
@@ -2886,25 +3006,17 @@
     "time": 1798753803,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock",
-    "publisher": "TipRanks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html",
-    "time": 1798747638,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Prediction: IonQ’s $1.2 Billion Backlog Could Change Its Growth Story",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-ionq-1-2-billion-160357363.html",
-    "time": 1798733037,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "RGTI": [
+   {
+    "title": "Rigetti Computing (RGTI) Stock Looks Above Fair Value Today",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-stock-looks-011044952.html",
+    "time": 1798852244,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Rigetti Just Delivered India’s Largest Operational Quantum Computer. Here’s the $8.4 Million Question Before Investing",
     "publisher": "24/7 Wall St.",
@@ -2918,14 +3030,6 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/technology/ai/articles/rigetti-completes-delivery-108-qubit-134500403.html",
     "time": 1798724700,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-vs-ionq-better-225702545.html",
-    "time": 1798671422,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -2958,6 +3062,14 @@
   ],
   "DDOG": [
    {
+    "title": "What Makes Datadog (DDOG) a New Buy Stock",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/makes-datadog-ddog-buy-stock-160003998.html",
+    "time": 1798819203,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
     "publisher": "Yahoo Finance",
     "link": "https://finance.yahoo.com/markets/article/datadog-stock-hit-after-a-reported-breach-as-hackers-come-for-the-cybersecurity-watchdogs-190936936.html",
@@ -2970,14 +3082,6 @@
     "publisher": "MT Newswires",
     "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-hackers-breach-datadog-180155601.html",
     "time": 1798740115,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/datadog-vs-synopsys-tech-stock-174500256.html",
-    "time": 1798739100,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -3088,6 +3192,14 @@
   ],
   "CCJ": [
    {
+    "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/uranium-fell-136-pound-18-190501859.html",
+    "time": 1798830301,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Cameco Is Down 51% From Its January High. What Will It Take to Get Back to $135?",
     "publisher": "TIKR",
     "link": "https://finance.yahoo.com/markets/stocks/articles/cameco-down-51-january-high-172443093.html",
@@ -3106,26 +3218,26 @@
   ],
   "ASTS": [
    {
+    "title": "Why This Quarter Could Be the Season to Speculate on AST SpaceMobile (ASTS) Stock",
+    "publisher": "Barchart",
+    "link": "https://finance.yahoo.com/markets/options/articles/why-quarter-could-season-speculate-161502140.html",
+    "time": 1798820102,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+   },
+   {
+    "title": "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/asts-stock-fell-66-despite-123243878.html",
+    "time": 1798806763,
+    "kind": "deal",
+    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
+   },
+   {
     "title": "A 65-Year-Old Who Bought 1,000 AST SpaceMobile Shares at $8 Just Watched a Space-Stock Selloff Send It Down 4%. Here’s What’s Left of His $16,000 Gain",
     "publisher": "24/7 Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/65-old-bought-1-000-175607486.html",
     "time": 1798739767,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Sell AST SpaceMobile Near $25: Howard Marks’ Cycle Warning Flags the One Dilution Clue Most Retail Bulls Are Ignoring",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sell-ast-spacemobile-near-25-172712057.html",
-    "time": 1798738032,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "The $1 Trillion Satellite Opportunity Behind ASTS",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/1-trillion-satellite-opportunity-behind-170442946.html",
-    "time": 1798736682,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -3158,31 +3270,47 @@
   ],
   "JOBY": [
    {
-    "title": "Is Joby Aviation a Millionaire-Maker Stock? Here's My Honest Answer.",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-millionaire-maker-stock-160502533.html",
-    "time": 1798733102,
+    "title": "Joby Aviation Is Down 16% in a Month. What Will It Take to Get JOBY Stock Back to $4?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-down-16-month-233232407.html",
+    "time": 1798846352,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Joby Aviation and Ondas Are Down 65%+ From Their Highs: Which Is the Better Buy?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-ondas-down-65-133814132.html",
-    "time": 1798724294,
+    "title": "When Should You Buy Joby Aviation Stock?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-joby-aviation-stock-124529343.html",
+    "time": 1798807529,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Joby Aviation Is Down 80% From Its January High. What Will It Take to Get Back to $16?",
-    "publisher": "TIKR",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-down-80-january-152428885.html",
-    "time": 1798644268,
+    "title": "Joby Aviation (JOBY) Is Back In The Spotlight, So What Is Driving It?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/joby-aviation-joby-back-spotlight-042141609.html",
+    "time": 1798777301,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "ACHR": [
+   {
+    "title": "Why Are Investors Still Not Selling Archer Aviation Stock?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-investors-still-not-selling-133145626.html",
+    "time": 1798810305,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Wall Street Analysts Think Archer Aviation (ACHR) Is a Good Investment: Is It?",
+    "publisher": "Zacks",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-archer-133004707.html",
+    "time": 1798810204,
+    "kind": "analyst",
+    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
+   },
    {
     "title": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation Acquired the Air Taxi Startup",
     "publisher": "Barchart",
@@ -3190,25 +3318,25 @@
     "time": 1798744045,
     "kind": "deal",
     "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
-   },
-   {
-    "title": "Archer Aviation (ACHR) Agrees Three Unit All Stock Deal And Cuts Workforce",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/archer-aviation-achr-agrees-three-171128375.html",
-    "time": 1798737088,
-    "kind": "deal",
-    "plain": "A deal or partnership can open new markets, but big deals are expensive and don't always pay off. Investors will watch the price paid."
-   },
-   {
-    "title": "Archer Aviation Stock Is Under $3. Is It a Bargain or a Trap?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/archer-aviation-stock-under-3-143002821.html",
-    "time": 1798727402,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "AXON": [
+   {
+    "title": "Axon Made About $1 Billion Before Stock Pay in 2024-2025 and “Pretty Much Nothing” After. Holders Pay in Dilution",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/axon-made-1-billion-stock-162141011.html",
+    "time": 1798820501,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Opinion: Even at a 30x Exit Multiple, Axon’s Fair Price Is “Only About $260 per Share.” Time to Sell?",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/opinion-even-30x-exit-multiple-115256857.html",
+    "time": 1798804376,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Axon Enterprise (AXON) Dips More Than Broader Market: What You Should Know",
     "publisher": "Zacks",
@@ -3216,25 +3344,17 @@
     "time": 1798754406,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Should I Buy Axon Stock Now?",
-    "publisher": "Trefis",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/buy-axon-stock-now-120015973.html",
-    "time": 1798718415,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Axon Enterprise vs. Docusign: Which Stock Is a Better Buy for 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/axon-enterprise-vs-docusign-stock-232002218.html",
-    "time": 1798672802,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "RTX": [
+   {
+    "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/heres-10-000-split-across-142002855.html",
+    "time": 1798813202,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   },
    {
     "title": "RTX Has Paid Dividends Since 1936 but L3Harris Offers Retirees a Higher Yield Today",
     "publisher": "24/7 Wall St.",
@@ -3250,66 +3370,58 @@
     "time": 1798731420,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally?",
-    "publisher": "Stocktwits",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-outperformed-rtx-l3harris-132914997.html",
-    "time": 1798723754,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "LCID": [
    {
-    "title": "Lucid Has a Problem That Money Alone Can't Fix",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lucid-problem-money-alone-cant-012002209.html",
-    "time": 1798766402,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "title": "Lucid Lost 75% in 2026. Its Q4 Delivery Report Is 2027’s First Test",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/lucid-lost-75-2026-q4-160812305.html",
+    "time": 1798819692,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    },
    {
-    "title": "Lucid Has Its Challenges, But LCID Stock Looks Too Cheap to Ignore Now",
-    "publisher": "Barchart",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lucid-challenges-lcid-stock-looks-192555119.html",
-    "time": 1798745155,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "title": "Lucid Tumbled 73% in 2026 Ahead of Its Fourth-Quarter Delivery Report. What Will It Take to Get LCID Stock Back to $3.50?",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/lucid-tumbled-73-2026-ahead-160544475.html",
+    "time": 1798819544,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    },
    {
-    "title": "Lucid Is Down More Than 99% From Its High. Is It Time to Sound the Alarm?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lucid-down-more-99-high-155002618.html",
-    "time": 1798732202,
+    "title": "What Is Lucid Group (LCID) Telling Investors With A 28,000 Car Recall?",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/lucid-group-lcid-telling-investors-070539164.html",
+    "time": 1798787139,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "NIO": [
    {
-    "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
-    "publisher": "TipRanks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
-    "time": 1798744009,
-    "kind": "legal",
-    "plain": "Legal or regulatory trouble costs money and attention. It usually only matters long-term if it's big compared with the company."
+    "title": "NIO Lost 51% in 2026. Its Q4 Deliveries Just Beat the Top of Its Guidance",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nio-lost-51-2026-q4-175115600.html",
+    "time": 1798825875,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    },
    {
-    "title": "NIO (NIO) Ties Up With Goodyear, Is The Stock Cheap Or Expensive?",
+    "title": "NIO (NYSE:NIO) Stock Gets Fair Value Trim As Analysts Reassess Margins And Growth",
     "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nio-nio-ties-goodyear-stock-171126561.html",
-    "time": 1798737086,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nio-nyse-nio-stock-gets-070511874.html",
+    "time": 1798787111,
+    "kind": "analyst",
+    "plain": "A Wall Street analyst changed their opinion. That can move the price for a day or two, but analysts are often wrong, so it's one view, not a verdict."
    },
    {
-    "title": "NIO (NYSE:NIO) Integrates Tire Intelligence Into The ET5T",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/technology/articles/nio-nyse-nio-integrates-tire-160655556.html",
-    "time": 1798733215,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+    "title": "NIO Inc. Provides December, Fourth Quarter and Full Year 2026 Delivery Update",
+    "publisher": "GlobeNewswire",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nio-inc-provides-december-fourth-043000944.html",
+    "time": 1798777800,
+    "kind": "earnings",
+    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    }
   ],
   "MAR": [
@@ -3364,6 +3476,32 @@
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
+  "CCL": [
+   {
+    "title": "Caribbean Travel Risks Might Change The Case For Investing In Carnival (CCL)",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/caribbean-travel-risks-might-change-050959461.html",
+    "time": 1798693799,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Royal Caribbean, Carnival, Norwegian stock hurt by Cuba strikes",
+    "publisher": "TheStreet",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cuba-strikes-hit-cruise-line-195600372.html",
+    "time": 1798660560,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Carnival Just Raised Its Dividend 33%. Trump’s Military Strikes in Cuba Could Give Income Investors a Cheaper Entry Point",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/carnival-just-raised-dividend-33-154602696.html",
+    "time": 1798559162,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
+   }
+  ],
   "UAL": [
    {
     "title": "Here's Why United Airlines (UAL) Fell More Than Broader Market",
@@ -3392,31 +3530,39 @@
   ],
   "HD": [
    {
-    "title": "Home Depot vs. Target: Which Stock Is a Better Buy for 2027?",
-    "publisher": "Motley Fool",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-vs-target-stock-125002076.html",
-    "time": 1798721402,
+    "title": "Home Depot and Lowe’s Stocks Haven’t Had Back-to-Back Down Years Like This Since 2008",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-lowe-stocks-haven-171355133.html",
+    "time": 1798823635,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Home Depot (HD) Falls More Steeply Than Broader Market: What Investors Need to Know",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-falls-more-214504887.html",
-    "time": 1798667104,
+    "title": "Home Depot Stock Once Lost 70%: Could You Wait?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-stock-once-lost-133145410.html",
+    "time": 1798810305,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    },
    {
-    "title": "Home Depot (HD) Detracted in Q3 Amid Frozen Housing Market Conditions",
-    "publisher": "Insider Monkey",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-detracted-q3-162232107.html",
-    "time": 1798647752,
-    "kind": "earnings",
-    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
+    "title": "Starbucks or Home Depot: The One Dividend Stock I’d Hold for the Next 10 Years",
+    "publisher": "TIKR",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/starbucks-home-depot-one-dividend-132230340.html",
+    "time": 1798809750,
+    "kind": "cash",
+    "plain": "The company is returning cash to shareholders (or splitting its shares). That usually signals management feels confident."
    }
   ],
   "LOW": [
+   {
+    "title": "Is Lowe's Stock Wrong For Money You Need Soon?",
+    "publisher": "Trefis",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/lowes-stock-wrong-money-soon-132033555.html",
+    "time": 1798809633,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Lowe's (LOW) Registers a Bigger Fall Than the Market: Important Facts to Note",
     "publisher": "Zacks",
@@ -3432,38 +3578,30 @@
     "time": 1798637735,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Lowe's (LOW) Stock Could Be Cheap Based On Future Cash Flow",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lowes-low-stock-could-cheap-042034503.html",
-    "time": 1798604434,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "TJX": [
+   {
+    "title": "Why TJX Companies (TJX) Is Drawing Fresh Attention",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/why-tjx-companies-tjx-drawing-231314149.html",
+    "time": 1798845194,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "TJX (TJX) Stock Looks Above Fair Value On Current Cash Flow",
+    "publisher": "Simply Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/tjx-tjx-stock-looks-above-210731239.html",
+    "time": 1798837651,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "TJX (TJX) Falls More Steeply Than Broader Market: What Investors Need to Know",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/tjx-tjx-falls-more-steeply-215005127.html",
     "time": 1798753805,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Is Trending Stock The TJX Companies, Inc. (TJX) a Buy Now?",
-    "publisher": "Zacks",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-tjx-companies-inc-130004206.html",
-    "time": 1798722004,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "TJ Maxx is opening stores in places you might not expect. Here’s why",
-    "publisher": "FastCompany",
-    "link": "https://finance.yahoo.com/small-business/articles/tj-maxx-opening-stores-places-210637167.html",
-    "time": 1798664797,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -3496,6 +3634,14 @@
   ],
   "TLRY": [
    {
+    "title": "A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/dea-judge-just-rattled-marijuana-043502637.html",
+    "time": 1798778102,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "Here's Why Tilray Brands, Inc. (TLRY) Fell More Than Broader Market",
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-tilray-brands-inc-220006372.html",
@@ -3510,14 +3656,6 @@
     "time": 1798668905,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Tilray Brands to Announce Second Fiscal Quarter Financial Results on January 7, 2027 (TSX:TLRY)",
-    "publisher": "CanadianMarkets.news",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/tilray-brands-announce-second-fiscal-120006410.html",
-    "time": 1798632006,
-    "kind": "earnings",
-    "plain": "Earnings are the company's report card. The stock usually moves on whether results beat or miss what investors expected, not on whether they were \"good\"."
    }
   ],
   "NEM": [
@@ -3534,14 +3672,6 @@
     "publisher": "Zacks",
     "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-corporation-nem-falls-more-215004229.html",
     "time": 1798581004,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
-    "publisher": "Simply Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/newmont-nem-could-63-overvalued-070908295.html",
-    "time": 1798182548,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
@@ -3574,31 +3704,39 @@
   ],
   "ARKK": [
    {
+    "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/safe-treasury-bonds-lost-more-180245285.html",
+    "time": 1798826565,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
+    "title": "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December",
+    "publisher": "24/7 Wall St.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-kept-adding-150525236.html",
+    "time": 1798815925,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
+   {
     "title": "ARKK’s 0.75% Fee Took Up to $3,750 From Every $500,000 Over the Past Year. Holders Still Ended Down 4.88%",
     "publisher": "24/7 Wall St.",
     "link": "https://finance.yahoo.com/markets/stocks/articles/arkk-0-75-fee-took-193340016.html",
     "time": 1798745620,
     "kind": "news",
     "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Cathie Wood’s ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
-    "publisher": "24/7 Wall St.",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-owns-1-175408494.html",
-    "time": 1798739648,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
-   },
-   {
-    "title": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
-    "publisher": "GuruFocus.com",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-3-3-million-231249478.html",
-    "time": 1798672369,
-    "kind": "news",
-    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
    }
   ],
   "SMH": [
+   {
+    "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+    "publisher": "Motley Fool",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/sell-semiconductor-etf-one-worst-015701757.html",
+    "time": 1798768621,
+    "kind": "news",
+    "plain": "Headlines can move a price for a day, but over years, returns follow how the business actually does."
+   },
    {
     "title": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
     "publisher": "Motley Fool",
